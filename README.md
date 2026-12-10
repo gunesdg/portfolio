@@ -35,3 +35,4 @@ Hepsi `assets/js/content.js` içinde yapılır:
 2. Netlify, Vercel veya Cloudflare Pages'te ücretsiz hesap aç ve depoyu bağla (derleme komutu yok, yayın klasörü: kök dizin).
 3. Alan adını bir alan adı firmasından al, barındırma panelinde "Custom domain" bölümüne ekle ve gösterilen DNS kayıtlarını alan adı firmasının paneline gir.
 4. Bundan sonra `content.js` dosyasında yaptığın her değişikliği GitHub'a gönderdiğinde site kendiliğinden güncellenir.
+Site: https://ecegunesdag.vercel.app
