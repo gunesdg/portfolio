@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#078ed4">
+  <title>Ecegüneş Dağ (EGD) — Yazılım Mühendisliği Portfolyosu</title>
+  <meta name="description" content="Ecegüneş Dağ — yazılım mühendisliği öğrencisi. Projeler, deneyim, TEKNOFEST 2026 derecesi, sertifikalar ve yazılar.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ecegüneş Dağ (EGD) — Yazılım Mühendisliği Portfolyosu">
+  <meta property="og:description" content="Projeler, deneyim, sertifikalar, başarılar ve yazılar.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='8' width='56' height='48' rx='10' fill='%23f78ae9' stroke='%23101128' stroke-width='4' transform='rotate(-6 32 32)'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='22' fill='%23101128' letter-spacing='-1'%3EEGD%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
+
+  <div class="topbar">
+    <div class="shell topbar-inner">
+      <span class="stripes" aria-hidden="true">///////</span><span data-i18n="topbar">PORTFOLYO DOSYASI · YAZILIM MÜHENDİSLİĞİ</span><span class="stripes" aria-hidden="true">///////</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="shell nav-inner" aria-label="Ana menü">
+      <a class="brand" href="#anasayfa"><span class="logo" data-bind="mark">EGD</span><em class="brand-name" data-bind="brand">Ecegüneş Dağ</em></a>
+      <div class="nav-right">
+        <div class="lang-switch" role="group" aria-label="Dil / Language">
+          <button type="button" data-lang="tr" aria-pressed="true">TR</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><i data-lucide="menu"></i></button>
+        <div id="nav-links" class="nav-links">
+          <a href="#hakkimda" data-i18n="nav_about">Hakkımda</a>
+          <a href="#ozgecmis" data-i18n="nav_resume">Yolculuk</a>
+          <a href="#projeler" data-i18n="nav_projects">Projeler</a>
+          <a href="#basarilar" data-i18n="nav_achievements">Başarılar</a>
+          <a href="#sertifikalar" data-i18n="nav_certs">Sertifikalar</a>
+          <a href="#blog" data-i18n="nav_blog">Blog</a>
+          <a class="nav-cta" href="#iletisim"><span data-i18n="nav_cta">İletişime geç</span> <i data-lucide="arrow-up-right"></i></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="anasayfa" class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="dot"></span> <span data-bind="greeting">MERHABA, BEN [AD SOYAD]</span>
+            <span class="status-pill" data-bind="status" hidden><i></i><span></span></span>
+          </div>
+          <h1 id="hero-title"><span data-i18n="hero_a">KODLA</span><span class="second" data-i18n="hero_b">ÜRET.</span></h1>
+          <p class="hero-lead" data-bind="lead"></p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projeler"><span data-i18n="btn_projects">Projelerimi keşfet</span> <i data-lucide="arrow-down-right"></i></a>
+            <a class="button secondary" data-bind="cv" href="#" download><span data-i18n="btn_cv">CV'mi indir</span> <i data-lucide="download"></i></a>
+          </div>
+          <div class="hero-stats" data-bind="stats"></div>
+          <p class="hero-small" data-i18n="hero_small">ÖĞRENİYORUM ✦ GELİŞTİRİYORUM ✦ PAYLAŞIYORUM</p>
+        </div>
+        <div class="hero-art" role="img" data-i18n-aria="art_label" aria-label="Kod editörü temalı dekoratif çizim">
+          <div class="orbit" aria-hidden="true"></div>
+          <span class="sparkle one" aria-hidden="true">✦</span><span class="sparkle two" aria-hidden="true">✳</span>
+          <div class="art-window" aria-hidden="true">
+            <div class="window-bar"><b></b><b></b><b></b><small>~/egd/portfolio.ts</small></div>
+            <div class="window-body" data-bind="code"></div>
+          </div>
+          <div class="art-sticker sticker-top" aria-hidden="true">IDEA → CODE ✦</div>
+          <div class="art-sticker sticker-bottom" aria-hidden="true">LEVEL UP ↗</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-inner" data-bind="ticker"></div></div>
+
+    <!-- HAKKIMDA -->
+    <section id="hakkimda" class="section cream-section" aria-labelledby="about-title">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="section-kicker" data-i18n="about_kicker">01 / PROFİL</div><h2 id="about-title" data-i18n="about_title">Kısaca ben.</h2></div>
+          <p class="section-note" data-i18n="about_note"></p>
+        </div>
+        <div class="about-grid">
+          <article class="panel about-main" data-bind="about"></article>
+          <aside class="panel profile-panel">
+            <div class="profile-icon" data-bind="photo"><span class="monogram">EGD</span></div>
+            <div>
+              <h3 data-i18n-html="profile_h3">Merak etmek.<br>Denemek.<br>İnşa etmek.</h3>
+              <p><span data-i18n="focus_label">Şu anki odağım:</span> <span data-bind="focus"></span></p>
+              <ul class="fact-list" data-bind="facts"></ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÖZGEÇMİŞ -->
+    <section id="ozgecmis" class="section resume-section" aria-labelledby="resume-title">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="section-kicker" data-i18n="resume_kicker">02 / YOLCULUK</div><h2 id="resume-title" data-i18n="resume_title">Yol haritam.</h2></div>
+          <p class="section-note" data-i18n="resume_note"></p>
+        </div>
+        <div class="resume-grid">
+          <article class="resume-card">
+            <div class="card-heading"><i data-lucide="graduation-cap"></i><h3 data-i18n="education">Eğitim</h3></div>
+            <div data-bind="education"></div>
+          </article>
+          <article class="resume-card">
+            <div class="card-heading"><i data-lucide="briefcase-business"></i><h3 data-i18n="experience">Deneyim</h3></div>
+            <div data-bind="experience"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- YETENEKLER -->
+    <section id="yetenekler" class="section white-section" aria-labelledby="skills-title">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="section-kicker" data-i18n="skills_kicker">03 / ARAÇ KUTUSU</div><h2 id="skills-title" data-i18n="skills_title">Nelerle üretiyorum?</h2></div>
+          <p class="section-note" data-i18n="skills_note"></p>
+        </div>
+        <div class="skills-grid" data-bind="skills"></div>
+      </div>
+    </section>
+
+    <!-- PROJELER -->
+    <section id="projeler" class="section projects-section" aria-labelledby="projects-title">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="section-kicker" data-i18n="projects_kicker">04 / SEÇİLİ ÇALIŞMALAR</div><h2 id="projects-title" data-i18n="projects_title">Fikirden ürüne.</h2></div>
+          <p class="section-note" data-i18n="projects_note"></p>
+        </div>
+        <div class="filter-row" role="group" data-i18n-aria="filter_label" data-bind="filters"></div>
+        <div class="projects-grid" data-bind="projects" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- BAŞARILAR -->
+    <section id="basarilar" class="section ach-section" aria-labelledby="ach-title">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="section-kicker" data-i18n="ach_kicker">05 / SAHNEDE</div><h2 id="ach-title" data-i18n="ach_title">Başarılar &amp; etkinlikler.</h2></div>
+          <p class="section-note" data-i18n="ach_note"></p>
+        </div>
+        <div class="ach-grid" data-bind="achievements"></div>
+      </div>
+    </section>
+
+    <!-- SERTİFİKALAR -->
+    <section id="sertifikalar" class="section cream-section cert-section" aria-labelledby="cert-title">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="section-kicker" data-i18n="certs_kicker">06 / ÖĞRENME GÜNLÜĞÜ</div><h2 id="cert-title" data-i18n="certs_title">Sertifikalar.</h2></div>
+          <p class="section-note" data-i18n="certs_note"></p>
+        </div>
+        <div class="filter-row" role="group" data-i18n-aria="filter_label" data-bind="cert-filters"></div>
+        <div class="cert-grid" data-bind="certs"></div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="section white-section" aria-labelledby="blog-title">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="section-kicker" data-i18n="blog_kicker">07 / NOT DEFTERİ</div><h2 id="blog-title" data-i18n="blog_title">Yazılar.</h2></div>
+          <p class="section-note" data-i18n="blog_note"></p>
+        </div>
+        <div class="blog-grid" data-bind="posts"></div>
+      </div>
+    </section>
+
+    <!-- İLETİŞİM -->
+    <section id="iletisim" class="section contact-section" aria-labelledby="contact-title">
+      <div class="shell">
+        <div class="contact-box">
+          <div class="section-kicker" data-i18n="contact_kicker">08 / BAĞLANTI KURALIM</div>
+          <h2 id="contact-title" data-i18n="contact_title">Birlikte ne inşa edebiliriz?</h2>
+          <p data-i18n="contact_text"></p>
+          <div class="contact-list" data-bind="contact"></div>
+          <a class="button pink" data-bind="cv2" href="#" download><span data-i18n="btn_cv">CV'mi indir</span> <i data-lucide="download"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PROJE DETAY SAYFASI (#proje-slug) -->
+  <main id="project-page" class="project-page" hidden tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="shell footer-mark" aria-hidden="true"><span data-bind="mark2">EGD</span><i>✦</i><em data-i18n="footer_tag">kodla · üret · paylaş</em></div>
+    <div class="shell footer-inner">
+      <span><strong data-bind="footer-name">[AD SOYAD]</strong> · <span data-bind="footer-role"></span> · © <span data-bind="year"></span></span>
+      <span><span data-i18n="footer_made">Merakla tasarlandı, özenle geliştirildi.</span> ✦ <a href="#anasayfa" data-i18n="back_top">Başa dön ↑</a></span>
+    </div>
+  </footer>
+
+  <!-- Blog yazısı okuyucu -->
+  <div id="reader" class="reader" hidden role="dialog" aria-modal="true" aria-labelledby="reader-title">
+    <div class="reader-bar"><div class="shell">
+      <span class="brand"><span class="logo" data-bind="mark3">EGD</span></span>
+      <button type="button" class="reader-close" data-close-reader><i data-lucide="arrow-left"></i> <span data-i18n="back">Yazılara dön</span></button>
+    </div></div>
+    <article data-bind="reader"></article>
+  </div>
+
+  <!-- Sertifika görüntüleyici -->
+  <div id="cert-modal" class="cert-modal" hidden>
+    <div class="cert-backdrop" data-close-cert></div>
+    <div class="cert-dialog" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" tabindex="-1">
+      <div class="cert-head">
+        <div><div class="section-kicker" data-bind="cert-kicker"></div><h2 id="cert-modal-title" data-bind="cert-title"></h2></div>
+        <button type="button" class="cert-close" data-close-cert><i data-lucide="x"></i><span class="sr" data-i18n="close">Kapat</span></button>
+      </div>
+      <div class="cert-tabs" data-bind="cert-tabs"></div>
+      <div class="cert-figure" data-bind="cert-figure"></div>
+      <div class="cert-info" data-bind="cert-info"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
