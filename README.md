@@ -11,7 +11,7 @@ assets/js/content.js    → ★ TÜM İÇERİĞİN BURADA: bilgiler, projeler, s
 assets/js/i18n.js       → Başlık ve düğme metinleri (TR/EN)
 assets/js/app.js        → Sitenin çalışma mantığı
 assets/img/             → Profil fotoğrafı ve proje ekran görüntüleri
-assets/cv/              → cv-tr.pdf ve cv-en.pdf
+assets/cv/              → CV PDF dosyası (yolu content.js içindeki person.cv alanında)
 ```
 
 ## İçerik ekleme
