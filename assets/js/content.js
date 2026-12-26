@@ -402,6 +402,7 @@ window.PORTFOLIO = {
   // cert: varsa ilgili sertifikanın id'si → "Belgeyi gör" bağlantısı çıkar
   // project: varsa ilgili projenin slug'ı → "İlgili proje" bağlantısı çıkar
   achievements: [
+    { kind: "event", date: { tr: "18 Aralık 2026", en: "18 Dec 2026" }, icon: "atom", title: { tr: "Kuantum Dünyasında İnsan, Güven ve Gelecek", en: "People, Trust and the Future in a Quantum World" }, text: { tr: "HSD Gedik ve ACM Gedik iş birliğiyle İstanbul Gedik Üniversitesi'nde düzenlenen etkinliğe katılım.", en: "Attended the event organised by HSD Gedik and ACM Gedik at Istanbul Gedik University." }, result: null, cert: "acm-kuantum" },
     { kind: "award", date: { tr: "Eylül–Ekim 2026", en: "Sep–Oct 2026" }, icon: "trophy", title: { tr: "TEKNOFEST 2026 Güneydoğu · Yapay Zekâ Dil Ajanları Yarışması", en: "TEKNOFEST 2026 Southeast · AI Language Agents Competition" }, text: { tr: "2. Senaryo – Katılım Bankacılığı kategorisinde ekip arkadaşlarımla geliştirdiğimiz Anatolia AI ile finale kaldık. Final Şanlıurfa'da yapıldı.", en: "Reached the finals in Scenario 2 – Participation Banking with Anatolia AI, built with my teammates. The final was held in Şanlıurfa." }, result: { tr: "Finalist · 5.'lik", en: "Finalist · 5th place" }, project: "anatolia-ai", cert: "teknofest-2026" },
     { kind: "research", date: "2026", icon: "flask-conical", title: { tr: "TÜBİTAK 2209-A Araştırma Projesi Başvurusu", en: "TÜBİTAK 2209-A Research Project Application" }, text: { tr: "Akıllı kampüs navigasyon uygulaması UNIPATH ile üniversite öğrencileri araştırma projeleri programına başvurduk.", en: "Applied to the undergraduate research programme with UNIPATH, our smart campus navigation app." }, result: null, project: "unipath" },
     { kind: "hackathon", date: "2026", icon: "zap", title: { tr: "Teknoloji Odaklı İnovasyon Hackathonu", en: "Technology-Focused Innovation Hackathon" }, text: { tr: "Çevik bir ekiple zaman baskısı altında MVP geliştirdik; sistem tasarımı, veri akış mimarisi ve jüri sunumunda aktif rol aldım.", en: "Built an MVP under time pressure with an agile team; I took an active role in system design, data-flow architecture and the jury pitch." }, result: null },
@@ -499,6 +500,14 @@ window.PORTFOLIO = {
       topic: { tr: "Blokzincir · Move · Web3", en: "Blockchain · Move · Web3" },
       number: "CERT-MIVRURN1-T3B5F4",
       docs: [{ label: { tr: "Eğitim sertifikası", en: "Training certificate" }, image: "assets/img/certs/acm-sui-blockchain.jpg", url: "https://www.acmgedik.com/sertifika/dogrula/CERT-MIVRURN1-T3B5F4" }]
+    },
+    {
+      id: "acm-kuantum", group: "event", icon: "atom",
+      title: { tr: "Kuantum Dünyasında İnsan, Güven ve Gelecek", en: "People, Trust and the Future in a Quantum World" },
+      issuer: "ACM Gedik Student Chapter", date: { tr: "18 Aralık 2026", en: "18 Dec 2026" },
+      topic: { tr: "Etkinlik", en: "Event" },
+      number: "CERT-MXYMBRFU-EX9ZF3",
+      docs: [{ label: { tr: "Katılım sertifikası", en: "Participation" }, image: "assets/img/certs/acm-kuantum.jpg" }]
     },
     {
       id: "acm-teknolojide-kadin", group: "event", icon: "users",
