@@ -142,30 +142,6 @@ window.PORTFOLIO = {
      image: ekran görüntüsü (örn. "assets/img/anatolia.png") — varsa çizimin yerine geçer */
   projects: [
     {
-      slug: "anatolia-ai",
-      title: { tr: "Anatolia AI", en: "Anatolia AI" },
-      subtitle: { tr: "Yapay zekâ destekli katılım bankacılığı analiz platformu", en: "AI-powered participation banking analysis platform" },
-      categories: ["ai", "web"],
-      year: "2026",
-      featured: true,
-      badge: { tr: "TEKNOFEST 5. ✦", en: "TEKNOFEST 5th ✦" },
-      visual: "data",
-      image: "",
-      summary: { tr: "Katılım bankalarının kampanya ve ürün metinlerinden finansal bilgileri çıkaran, bankaları karşılaştıran ve sonuçları dashboard ile chatbot üzerinden sunan yapay zekâ platformu.", en: "An AI platform that extracts financial details from participation banks' campaign and product texts, compares banks and presents results via a dashboard and chatbot." },
-      role: { tr: "Geliştirici", en: "Developer" },
-      team: { tr: "4 kişilik ekip", en: "Team of 4" },
-      context: { tr: "TEKNOFEST 2026 · Yapay Zekâ Dil Ajanları Yarışması", en: "TEKNOFEST 2026 · AI Language Agents Competition" },
-      contribution: { tr: "Dört kişilik ekipte projenin geliştirme ve iyileştirme süreçlerinde ve TEKNOFEST yarışma sürecinde yer aldım.", en: "As part of a four-person team, I contributed to the project's development, improvement and TEKNOFEST competition process." },
-      highlights: [
-        { tr: "Katılım Bankacılığı senaryosunda Türkiye 5.'liği", en: "5th place nationally in the Participation Banking scenario" },
-        { tr: "Kampanya ve ürün metinlerinden NLP ile yapılandırılmış finansal veri çıkarımı", en: "NLP-based extraction of structured financial data from campaign and product texts" },
-        { tr: "Bankalar arası karşılaştırma; sonuçlar dashboard ve RAG tabanlı chatbot ile sunuluyor", en: "Cross-bank comparison, surfaced through a dashboard and a RAG-based chatbot" }
-      ],
-      result: { tr: "TEKNOFEST 2026 Yapay Zekâ Dil Ajanları Yarışması, 2. Senaryo (Katılım Bankacılığı) kategorisinde 5. sıra.", en: "5th place in TEKNOFEST 2026 AI Language Agents Competition, Scenario 2 (Participation Banking)." },
-      tech: ["Python", "NLP", "RAG", "FastAPI", "Next.js", "React", "TypeScript", "PostgreSQL", "SQLite", "Docker"],
-      links: { demo: "", code: "https://github.com/mehmetefeaytas/anatoliaAI" }
-    },
-    {
       slug: "kardiyo-mlp",
       title: { tr: "Kardiyo MLP", en: "Cardio MLP" },
       subtitle: { tr: "Sıfırdan yapay sinir ağı ile kalp-damar hastalığı risk tahmini", en: "Cardiovascular disease risk prediction with a neural network built from scratch" },
@@ -189,6 +165,32 @@ window.PORTFOLIO = {
       result: { tr: "5 katlı çapraz doğrulamada ortalama %83,48 (±3,52) doğruluk.", en: "Mean accuracy of 83.48% (±3.52) in 5-fold cross-validation." },
       tech: ["Python", "NumPy", "pandas", "Matplotlib", { tr: "Yapay sinir ağları (MLP)", en: "Neural networks (MLP)" }, "Flutter", "Dart"],
       links: { demo: "", code: "https://github.com/gunesdg/kardiyo-mlp" }
+    },
+    {
+      slug: "solea-ai",
+      title: { tr: "Solea AI", en: "Solea AI" },
+      subtitle: { tr: "Yapay zekâ uygulaması için abonelik yönetim sistemi", en: "Subscription management system for an AI app" },
+      categories: ["web", "analysis"],
+      year: "2026",
+      featured: true,
+      badge: { tr: "Veritabanı · Bireysel proje", en: "Database · Solo project" },
+      visual: "data",
+      image: "",
+      summary: { tr: "Kurgusal bir yapay zekâ uygulamasının kullanıcılarını, paketlerini, aboneliklerini, ödemelerini ve destek taleplerini yöneten veritabanı ve yönetim paneli. Veri SQL Server'da duruyor; panel gelir, iptal ve kullanım analizlerini doğrudan veritabanından hesaplıyor.", en: "A database and admin panel that manages the users, plans, subscriptions, payments and support tickets of a fictional AI app. The data lives in SQL Server, and the panel computes revenue, churn and usage analytics straight from the database." },
+      role: { tr: "Veritabanı tasarımı, backend ve arayüz", en: "Database design, backend & frontend" },
+      team: { tr: "Bireysel", en: "Solo" },
+      context: { tr: "Veritabanı dersi dönem projesi", en: "Database course project" },
+      contribution: { tr: "Projenin tamamını tek başıma yaptım: ER modeli ve şema, veri üretme ve temizleme betikleri, T-SQL sorguları, Flask API, React arayüzü, testler, rapor ve README.", en: "I built the whole project on my own: ER model and schema, data generation and cleaning scripts, T-SQL queries, Flask API, React frontend, tests, report and README." },
+      highlights: [
+        { tr: "3NF'de 18 tablo; bire bir, bire çok ve çoka çok ilişkiler; PK, FK, NOT NULL, UNIQUE, CHECK ve DEFAULT kısıtları", en: "18 tables in 3NF; one-to-one, one-to-many and many-to-many relations; PK, FK, NOT NULL, UNIQUE, CHECK and DEFAULT constraints" },
+        { tr: "Yaklaşık 280 bin kayıtlık sentetik veri; hatalı ve tekrar eden 138 kayıt temizlenip loglandı", en: "About 280k synthetic records; 138 faulty or duplicate records cleaned and logged" },
+        { tr: "30 SELECT ve 16 CRUD sorgusu, 17 ileri düzey analiz, görünümler ve 10'dan fazla iş kuralı", en: "30 SELECT and 16 CRUD queries, 17 advanced analyses, views and 10+ business rules" },
+        { tr: "KPI'lar ve gelir, iptal, kohort grafikleriyle yönetim paneli; CRUD ekranları, filtreler ve SQL sorgu paneli", en: "Admin dashboard with KPIs and revenue, churn and cohort charts; CRUD screens, filters and a SQL query panel" },
+        { tr: "56 test senaryosunun hepsi başarılı; ER diyagramı, rapor ve veritabanı yedeği depoda", en: "All 56 test scenarios pass; ER diagram, report and database backup in the repo" }
+      ],
+      result: null,
+      tech: ["SQL Server (T-SQL)", "Python", "Flask", "pyodbc", "React", "TypeScript", "Vite", "Tailwind CSS"],
+      links: { demo: "", code: "https://github.com/gunesdg/solea-ai" }
     },
     {
       slug: "unipath",
@@ -219,30 +221,28 @@ window.PORTFOLIO = {
       links: { demo: "", code: "" }
     },
     {
-      slug: "solea-ai",
-      title: { tr: "Solea AI", en: "Solea AI" },
-      subtitle: { tr: "Yapay zekâ uygulaması için abonelik yönetim sistemi", en: "Subscription management system for an AI app" },
-      categories: ["web", "analysis"],
+      slug: "anatolia-ai",
+      title: { tr: "Anatolia AI", en: "Anatolia AI" },
+      subtitle: { tr: "Yapay zekâ destekli katılım bankacılığı analiz platformu", en: "AI-powered participation banking analysis platform" },
+      categories: ["ai", "web"],
       year: "2026",
       featured: true,
-      badge: { tr: "Veritabanı · Bireysel proje", en: "Database · Solo project" },
+      badge: { tr: "TEKNOFEST 5. ✦", en: "TEKNOFEST 5th ✦" },
       visual: "data",
       image: "",
-      summary: { tr: "Kurgusal bir yapay zekâ uygulamasının kullanıcılarını, paketlerini, aboneliklerini, ödemelerini ve destek taleplerini yöneten veritabanı ve yönetim paneli. Veri SQL Server'da duruyor; panel gelir, iptal ve kullanım analizlerini doğrudan veritabanından hesaplıyor.", en: "A database and admin panel that manages the users, plans, subscriptions, payments and support tickets of a fictional AI app. The data lives in SQL Server, and the panel computes revenue, churn and usage analytics straight from the database." },
-      role: { tr: "Veritabanı tasarımı, backend ve arayüz", en: "Database design, backend & frontend" },
-      team: { tr: "Bireysel", en: "Solo" },
-      context: { tr: "Veritabanı dersi dönem projesi", en: "Database course project" },
-      contribution: { tr: "Projenin tamamını tek başıma yaptım: ER modeli ve şema, veri üretme ve temizleme betikleri, T-SQL sorguları, Flask API, React arayüzü, testler, rapor ve README.", en: "I built the whole project on my own: ER model and schema, data generation and cleaning scripts, T-SQL queries, Flask API, React frontend, tests, report and README." },
+      summary: { tr: "Katılım bankalarının kampanya ve ürün metinlerinden finansal bilgileri çıkaran, bankaları karşılaştıran ve sonuçları dashboard ile chatbot üzerinden sunan yapay zekâ platformu.", en: "An AI platform that extracts financial details from participation banks' campaign and product texts, compares banks and presents results via a dashboard and chatbot." },
+      role: { tr: "Geliştirici", en: "Developer" },
+      team: { tr: "4 kişilik ekip", en: "Team of 4" },
+      context: { tr: "TEKNOFEST 2026 · Yapay Zekâ Dil Ajanları Yarışması", en: "TEKNOFEST 2026 · AI Language Agents Competition" },
+      contribution: { tr: "Dört kişilik ekipte projenin geliştirme ve iyileştirme süreçlerinde ve TEKNOFEST yarışma sürecinde yer aldım.", en: "As part of a four-person team, I contributed to the project's development, improvement and TEKNOFEST competition process." },
       highlights: [
-        { tr: "3NF'de 18 tablo; bire bir, bire çok ve çoka çok ilişkiler; PK, FK, NOT NULL, UNIQUE, CHECK ve DEFAULT kısıtları", en: "18 tables in 3NF; one-to-one, one-to-many and many-to-many relations; PK, FK, NOT NULL, UNIQUE, CHECK and DEFAULT constraints" },
-        { tr: "Yaklaşık 280 bin kayıtlık sentetik veri; hatalı ve tekrar eden 138 kayıt temizlenip loglandı", en: "About 280k synthetic records; 138 faulty or duplicate records cleaned and logged" },
-        { tr: "30 SELECT ve 16 CRUD sorgusu, 17 ileri düzey analiz, görünümler ve 10'dan fazla iş kuralı", en: "30 SELECT and 16 CRUD queries, 17 advanced analyses, views and 10+ business rules" },
-        { tr: "KPI'lar ve gelir, iptal, kohort grafikleriyle yönetim paneli; CRUD ekranları, filtreler ve SQL sorgu paneli", en: "Admin dashboard with KPIs and revenue, churn and cohort charts; CRUD screens, filters and a SQL query panel" },
-        { tr: "56 test senaryosunun hepsi başarılı; ER diyagramı, rapor ve veritabanı yedeği depoda", en: "All 56 test scenarios pass; ER diagram, report and database backup in the repo" }
+        { tr: "Katılım Bankacılığı senaryosunda Türkiye 5.'liği", en: "5th place nationally in the Participation Banking scenario" },
+        { tr: "Kampanya ve ürün metinlerinden NLP ile yapılandırılmış finansal veri çıkarımı", en: "NLP-based extraction of structured financial data from campaign and product texts" },
+        { tr: "Bankalar arası karşılaştırma; sonuçlar dashboard ve RAG tabanlı chatbot ile sunuluyor", en: "Cross-bank comparison, surfaced through a dashboard and a RAG-based chatbot" }
       ],
-      result: null,
-      tech: ["SQL Server (T-SQL)", "Python", "Flask", "pyodbc", "React", "TypeScript", "Vite", "Tailwind CSS"],
-      links: { demo: "", code: "https://github.com/gunesdg/solea-ai" }
+      result: { tr: "TEKNOFEST 2026 Yapay Zekâ Dil Ajanları Yarışması, 2. Senaryo (Katılım Bankacılığı) kategorisinde 5. sıra.", en: "5th place in TEKNOFEST 2026 AI Language Agents Competition, Scenario 2 (Participation Banking)." },
+      tech: ["Python", "NLP", "RAG", "FastAPI", "Next.js", "React", "TypeScript", "PostgreSQL", "SQLite", "Docker"],
+      links: { demo: "", code: "https://github.com/mehmetefeaytas/anatoliaAI" }
     },
     {
       slug: "my-admin",
@@ -293,28 +293,6 @@ window.PORTFOLIO = {
       links: { demo: "", code: "https://github.com/gunesdg/GraphColoring-ExamScheduler" }
     },
     {
-      slug: "mevzuat-asistani",
-      title: { tr: "Yapay Zekâ Destekli Mevzuat Asistanı", en: "AI Regulation Assistant" },
-      subtitle: { tr: "Belgeye dayalı soru-cevap asistanı", en: "Document-grounded Q&A assistant" },
-      categories: ["ai"],
-      year: "2025",
-      featured: false,
-      badge: null,
-      visual: "chat",
-      image: "",
-      summary: { tr: "Üniversite mevzuat belgelerini kaynak alan, uydurma yanıtları önlemek için kapalı bir veri setiyle (RAG yaklaşımı) çalışan soru-cevap asistanı.", en: "A Q&A assistant grounded in university regulation documents, working on a closed dataset (RAG approach) to prevent hallucinated answers." },
-      role: null, team: null, context: null,
-      contribution: { tr: "Yapılandırılmış belgelerden bilgi çıkarımı, bağlama dayalı yanıt üretimi ve uygulamanın Vercel üzerinde yayına alınması süreçlerini yürüttüm.", en: "I handled information extraction from structured documents, context-based answer generation and deploying the app on Vercel." },
-      highlights: [
-        { tr: "RAG ile yalnızca mevzuat belgelerine dayanan yanıtlar", en: "RAG-based answers grounded only in regulation documents" },
-        { tr: "Streamlit arayüzü", en: "Streamlit interface" },
-        { tr: "Vercel üzerinde yayında", en: "Deployed on Vercel" }
-      ],
-      result: null,
-      tech: ["Python", "Streamlit", "RAG", "Git", "Vercel"],
-      links: { demo: "", code: "" }
-    },
-    {
       slug: "ogrenci-yonetim-sistemi",
       title: { tr: "Öğrenci Kayıt ve Yönetim Sistemi", en: "Student Registration & Management System" },
       subtitle: { tr: "Masaüstü yönetim paneli", en: "Desktop management panel" },
@@ -356,6 +334,28 @@ window.PORTFOLIO = {
       ],
       result: null,
       tech: ["VS Code", "Git / GitHub", "Vercel"],
+      links: { demo: "", code: "" }
+    },
+    {
+      slug: "mevzuat-asistani",
+      title: { tr: "Yapay Zekâ Destekli Mevzuat Asistanı", en: "AI Regulation Assistant" },
+      subtitle: { tr: "Belgeye dayalı soru-cevap asistanı", en: "Document-grounded Q&A assistant" },
+      categories: ["ai"],
+      year: "2025",
+      featured: false,
+      badge: null,
+      visual: "chat",
+      image: "",
+      summary: { tr: "Üniversite mevzuat belgelerini kaynak alan, uydurma yanıtları önlemek için kapalı bir veri setiyle (RAG yaklaşımı) çalışan soru-cevap asistanı.", en: "A Q&A assistant grounded in university regulation documents, working on a closed dataset (RAG approach) to prevent hallucinated answers." },
+      role: null, team: null, context: null,
+      contribution: { tr: "Yapılandırılmış belgelerden bilgi çıkarımı, bağlama dayalı yanıt üretimi ve uygulamanın Vercel üzerinde yayına alınması süreçlerini yürüttüm.", en: "I handled information extraction from structured documents, context-based answer generation and deploying the app on Vercel." },
+      highlights: [
+        { tr: "RAG ile yalnızca mevzuat belgelerine dayanan yanıtlar", en: "RAG-based answers grounded only in regulation documents" },
+        { tr: "Streamlit arayüzü", en: "Streamlit interface" },
+        { tr: "Vercel üzerinde yayında", en: "Deployed on Vercel" }
+      ],
+      result: null,
+      tech: ["Python", "Streamlit", "RAG", "Git", "Vercel"],
       links: { demo: "", code: "" }
     },
     {
@@ -423,6 +423,64 @@ window.PORTFOLIO = {
   },
   certificates: [
     {
+      id: "acm-kuantum", group: "event", icon: "atom",
+      title: { tr: "Kuantum Dünyasında İnsan, Güven ve Gelecek", en: "People, Trust and the Future in a Quantum World" },
+      issuer: "ACM Gedik Student Chapter", date: { tr: "18 Aralık 2026", en: "18 Dec 2026" },
+      topic: { tr: "Etkinlik", en: "Event" },
+      number: "CERT-MXYMBRFU-EX9ZF3",
+      docs: [{ label: { tr: "Katılım sertifikası", en: "Participation" }, image: "assets/img/certs/acm-kuantum.jpg" }]
+    },
+    {
+      id: "cisco-os-support", group: "course", icon: "wrench",
+      title: { tr: "Operating Systems Support", en: "Operating Systems Support" },
+      issuer: { tr: "Cisco Networking Academy · SiberYetenek-CyberTalent", en: "Cisco Networking Academy · SiberYetenek-CyberTalent" }, date: { tr: "13 Kasım 2026", en: "13 Nov 2026" },
+      topic: { tr: "BT destek · 22 saat", en: "IT support · 22 hours" },
+      note: { tr: "Windows, macOS ve mobil sistemlerde sorun giderme; müşteri hizmetleri becerileri ve giriş seviyesi BT destek rollerine hazırlık. Eğitmen: Dr. Arzu Kılıtcı Calayır.", en: "Troubleshooting Windows, macOS and mobile systems; customer service skills and preparation for entry-level IT support roles. Instructor: Dr. Arzu Kılıtcı Calayır." },
+      number: "9d60c1ef-9d5e-46c3-ac29-3642c77e630a",
+      docs: [{ label: { tr: "Sertifika", en: "Certificate" }, image: "assets/img/certs/cisco-os-support.jpg", url: "https://www.netacad.com/recognitions/verify/9d60c1ef-9d5e-46c3-ac29-3642c77e630a" }]
+    },
+    {
+      id: "cisco-os-basics", group: "course", icon: "monitor-cog",
+      title: { tr: "Operating Systems Basics", en: "Operating Systems Basics" },
+      issuer: { tr: "Cisco Networking Academy · SiberYetenek-CyberTalent", en: "Cisco Networking Academy · SiberYetenek-CyberTalent" }, date: { tr: "13 Kasım 2026", en: "13 Nov 2026" },
+      topic: { tr: "İşletim sistemleri · 12 saat", en: "Operating systems · 12 hours" },
+      note: { tr: "Bilgisayar ve mobil cihaz işletim sistemlerinin temelleri. Kazanılan beceriler: Linux, Windows, Android, iOS, mobil ağ bağlantısı ve işletim sistemi güvenliği. Eğitmen: Dr. Arzu Kılıtcı Calayır.", en: "Fundamentals of computer and mobile operating systems. Skills: Linux, Windows, Android, iOS, mobile network connectivity and operating system security. Instructor: Dr. Arzu Kılıtcı Calayır." },
+      number: "237771e7-3d1d-4980-8191-9a8d56e5a1c3",
+      docs: [{ label: { tr: "Sertifika", en: "Certificate" }, image: "assets/img/certs/cisco-os-basics.jpg", url: "https://www.netacad.com/recognitions/verify/237771e7-3d1d-4980-8191-9a8d56e5a1c3" }]
+    },
+    {
+      id: "teknofest-2026", group: "competition", icon: "trophy",
+      title: { tr: "TEKNOFEST 2026 · Yapay Zekâ Dil Ajanları Yarışması", en: "TEKNOFEST 2026 · AI Language Agents Competition" },
+      issuer: { tr: "T3 Vakfı & TEKNOFEST", en: "T3 Foundation & TEKNOFEST" }, date: { tr: "30 Eylül – 4 Ekim 2026", en: "30 Sep – 4 Oct 2026" },
+      topic: { tr: "Finalist", en: "Finalist" },
+      note: { tr: "TEKNOFEST 2026 Güneydoğu kapsamında, Şanlıurfa GAP Havalimanı'nda düzenlenen yarışmada finalist olarak katılım belgesi.", en: "Finalist participation certificate from the TEKNOFEST 2026 Southeast competition held at Şanlıurfa GAP Airport." },
+      docs: [{ label: { tr: "Katılım belgesi", en: "Participation" }, image: "assets/img/certs/teknofest-2026.jpg", url: "" }]
+    },
+    {
+      id: "acm-teknolojide-kadin", group: "event", icon: "users",
+      title: { tr: "Yazılım Dünyasında Değişen Roller ve Teknolojide Kadın", en: "Changing Roles in Software and Women in Tech" },
+      issuer: "ACM Gedik Student Chapter", date: { tr: "12 Mart 2026", en: "12 Mar 2026" },
+      topic: { tr: "Seminer", en: "Seminar" },
+      number: "CERT-MMNX3KT2-W6P8Z1",
+      docs: [{ label: { tr: "Katılım sertifikası", en: "Participation" }, image: "assets/img/certs/acm-teknolojide-kadin.jpg", url: "https://www.acmgedik.com/sertifika/dogrula/CERT-MMNX3KT2-W6P8Z1" }]
+    },
+    {
+      id: "acm-career-talks", group: "event", icon: "mic",
+      title: { tr: "ACM Tech & Career Talks #1", en: "ACM Tech & Career Talks #1" },
+      issuer: "ACM Gedik Student Chapter", date: { tr: "28 Şubat 2026", en: "28 Feb 2026" },
+      topic: { tr: "Söyleşi", en: "Talk" },
+      number: "CERT-MM6BUGO5-55ELSH",
+      docs: [{ label: { tr: "Katılım sertifikası", en: "Participation" }, image: "assets/img/certs/acm-career-talks.jpg", url: "https://www.acmgedik.com/sertifika/dogrula/CERT-MM6BUGO5-55ELSH" }]
+    },
+    {
+      id: "ai-web", group: "course", icon: "sparkles",
+      title: { tr: "Yapay Zekâ ile Web Uygulamanı Tasarla", en: "Design Your Web App with AI" },
+      issuer: { tr: "Üçüncü Binyıl Akademi", en: "Üçüncü Binyıl Academy" }, date: "21.02.2026",
+      topic: { tr: "Seminer · Claude, React, Tailwind", en: "Seminar · Claude, React, Tailwind" },
+      number: "00000052",
+      docs: [{ label: { tr: "Seminer katılım sertifikası", en: "Seminar certificate" }, image: "assets/img/certs/ucuncu-binyil-ai-web.jpg", url: "" }]
+    },
+    {
       id: "veri-ai", group: "course", icon: "brain-circuit",
       title: { tr: "Yapay Zekâ ve Makine Öğrenmesi", en: "Artificial Intelligence & Machine Learning" },
       issuer: { tr: "Veri Analizi Okulu · YÖK", en: "Data Analysis School · YÖK" }, date: "2025 – 2026",
@@ -445,38 +503,28 @@ window.PORTFOLIO = {
       ]
     },
     {
-      id: "teknofest-2026", group: "competition", icon: "trophy",
-      title: { tr: "TEKNOFEST 2026 · Yapay Zekâ Dil Ajanları Yarışması", en: "TEKNOFEST 2026 · AI Language Agents Competition" },
-      issuer: { tr: "T3 Vakfı & TEKNOFEST", en: "T3 Foundation & TEKNOFEST" }, date: { tr: "30 Eylül – 4 Ekim 2026", en: "30 Sep – 4 Oct 2026" },
-      topic: { tr: "Finalist", en: "Finalist" },
-      note: { tr: "TEKNOFEST 2026 Güneydoğu kapsamında, Şanlıurfa GAP Havalimanı'nda düzenlenen yarışmada finalist olarak katılım belgesi.", en: "Finalist participation certificate from the TEKNOFEST 2026 Southeast competition held at Şanlıurfa GAP Airport." },
-      docs: [{ label: { tr: "Katılım belgesi", en: "Participation" }, image: "assets/img/certs/teknofest-2026.jpg", url: "" }]
+      id: "acm-fidan", group: "event", icon: "sprout",
+      title: { tr: "ACM Gedik ile Fidan Dikme Etkinliği", en: "Tree Planting with ACM Gedik" },
+      issuer: "ACM Gedik Student Chapter", date: { tr: "12 Aralık 2025", en: "12 Dec 2025" },
+      topic: { tr: "Gönüllülük", en: "Volunteering" },
+      number: "CERT-MJ3507ST-EQ4NZO",
+      docs: [{ label: { tr: "Katılım sertifikası", en: "Participation" }, image: "assets/img/certs/acm-fidan.jpg", url: "https://www.acmgedik.com/sertifika/dogrula/CERT-MJ3507ST-EQ4NZO" }]
     },
     {
-      id: "cisco-os-support", group: "course", icon: "wrench",
-      title: { tr: "Operating Systems Support", en: "Operating Systems Support" },
-      issuer: { tr: "Cisco Networking Academy · SiberYetenek-CyberTalent", en: "Cisco Networking Academy · SiberYetenek-CyberTalent" }, date: { tr: "13 Kasım 2026", en: "13 Nov 2026" },
-      topic: { tr: "BT destek · 22 saat", en: "IT support · 22 hours" },
-      note: { tr: "Windows, macOS ve mobil sistemlerde sorun giderme; müşteri hizmetleri becerileri ve giriş seviyesi BT destek rollerine hazırlık. Eğitmen: Dr. Arzu Kılıtcı Calayır.", en: "Troubleshooting Windows, macOS and mobile systems; customer service skills and preparation for entry-level IT support roles. Instructor: Dr. Arzu Kılıtcı Calayır." },
-      number: "9d60c1ef-9d5e-46c3-ac29-3642c77e630a",
-      docs: [{ label: { tr: "Sertifika", en: "Certificate" }, image: "assets/img/certs/cisco-os-support.jpg", url: "https://www.netacad.com/recognitions/verify/9d60c1ef-9d5e-46c3-ac29-3642c77e630a" }]
+      id: "acm-sui", group: "course", icon: "blocks",
+      title: { tr: "Blockchain Workshop · Sui & ACM Gedik", en: "Blockchain Workshop · Sui & ACM Gedik" },
+      issuer: "ACM Gedik Student Chapter", date: { tr: "7 Aralık 2025", en: "7 Dec 2025" },
+      topic: { tr: "Blokzincir · Move · Web3", en: "Blockchain · Move · Web3" },
+      number: "CERT-MIVRURN1-T3B5F4",
+      docs: [{ label: { tr: "Eğitim sertifikası", en: "Training certificate" }, image: "assets/img/certs/acm-sui-blockchain.jpg", url: "https://www.acmgedik.com/sertifika/dogrula/CERT-MIVRURN1-T3B5F4" }]
     },
     {
-      id: "cisco-os-basics", group: "course", icon: "monitor-cog",
-      title: { tr: "Operating Systems Basics", en: "Operating Systems Basics" },
-      issuer: { tr: "Cisco Networking Academy · SiberYetenek-CyberTalent", en: "Cisco Networking Academy · SiberYetenek-CyberTalent" }, date: { tr: "13 Kasım 2026", en: "13 Nov 2026" },
-      topic: { tr: "İşletim sistemleri · 12 saat", en: "Operating systems · 12 hours" },
-      note: { tr: "Bilgisayar ve mobil cihaz işletim sistemlerinin temelleri. Kazanılan beceriler: Linux, Windows, Android, iOS, mobil ağ bağlantısı ve işletim sistemi güvenliği. Eğitmen: Dr. Arzu Kılıtcı Calayır.", en: "Fundamentals of computer and mobile operating systems. Skills: Linux, Windows, Android, iOS, mobile network connectivity and operating system security. Instructor: Dr. Arzu Kılıtcı Calayır." },
-      number: "237771e7-3d1d-4980-8191-9a8d56e5a1c3",
-      docs: [{ label: { tr: "Sertifika", en: "Certificate" }, image: "assets/img/certs/cisco-os-basics.jpg", url: "https://www.netacad.com/recognitions/verify/237771e7-3d1d-4980-8191-9a8d56e5a1c3" }]
-    },
-    {
-      id: "ai-web", group: "course", icon: "sparkles",
-      title: { tr: "Yapay Zekâ ile Web Uygulamanı Tasarla", en: "Design Your Web App with AI" },
-      issuer: { tr: "Üçüncü Binyıl Akademi", en: "Üçüncü Binyıl Academy" }, date: "21.02.2026",
-      topic: { tr: "Seminer · Claude, React, Tailwind", en: "Seminar · Claude, React, Tailwind" },
-      number: "00000052",
-      docs: [{ label: { tr: "Seminer katılım sertifikası", en: "Seminar certificate" }, image: "assets/img/certs/ucuncu-binyil-ai-web.jpg", url: "" }]
+      id: "acm-tusas", group: "event", icon: "plane",
+      title: { tr: "TUSAŞ Teknik Gezisi", en: "Turkish Aerospace (TUSAŞ) Technical Visit" },
+      issuer: "ACM Gedik Student Chapter", date: { tr: "27 Kasım 2025", en: "27 Nov 2025" },
+      topic: { tr: "Teknik gezi", en: "Technical visit" },
+      number: "CERT-MIJ1A5MA-C92VZ0",
+      docs: [{ label: { tr: "Katılım sertifikası", en: "Participation" }, image: "assets/img/certs/acm-tusas.jpg", url: "https://www.acmgedik.com/sertifika/dogrula/CERT-MIJ1A5MA-C92VZ0" }]
     },
     {
       id: "akbank-siber", group: "course", icon: "shield",
@@ -492,54 +540,6 @@ window.PORTFOLIO = {
       topic: { tr: "Siber güvenlik", en: "Cybersecurity" },
       note: { tr: "Gelecek Hayalim Projesi farkındalık programı kapsamındaki eğitimi başarıyla tamamladım.", en: "Successfully completed the training within the Gelecek Hayalim awareness programme." },
       docs: [{ label: { tr: "Katılım sertifikası", en: "Certificate" }, image: "assets/img/certs/gelecek-hayalim-siber.jpg", url: "" }]
-    },
-    {
-      id: "acm-sui", group: "course", icon: "blocks",
-      title: { tr: "Blockchain Workshop · Sui & ACM Gedik", en: "Blockchain Workshop · Sui & ACM Gedik" },
-      issuer: "ACM Gedik Student Chapter", date: { tr: "7 Aralık 2025", en: "7 Dec 2025" },
-      topic: { tr: "Blokzincir · Move · Web3", en: "Blockchain · Move · Web3" },
-      number: "CERT-MIVRURN1-T3B5F4",
-      docs: [{ label: { tr: "Eğitim sertifikası", en: "Training certificate" }, image: "assets/img/certs/acm-sui-blockchain.jpg", url: "https://www.acmgedik.com/sertifika/dogrula/CERT-MIVRURN1-T3B5F4" }]
-    },
-    {
-      id: "acm-kuantum", group: "event", icon: "atom",
-      title: { tr: "Kuantum Dünyasında İnsan, Güven ve Gelecek", en: "People, Trust and the Future in a Quantum World" },
-      issuer: "ACM Gedik Student Chapter", date: { tr: "18 Aralık 2026", en: "18 Dec 2026" },
-      topic: { tr: "Etkinlik", en: "Event" },
-      number: "CERT-MXYMBRFU-EX9ZF3",
-      docs: [{ label: { tr: "Katılım sertifikası", en: "Participation" }, image: "assets/img/certs/acm-kuantum.jpg" }]
-    },
-    {
-      id: "acm-teknolojide-kadin", group: "event", icon: "users",
-      title: { tr: "Yazılım Dünyasında Değişen Roller ve Teknolojide Kadın", en: "Changing Roles in Software and Women in Tech" },
-      issuer: "ACM Gedik Student Chapter", date: { tr: "12 Mart 2026", en: "12 Mar 2026" },
-      topic: { tr: "Seminer", en: "Seminar" },
-      number: "CERT-MMNX3KT2-W6P8Z1",
-      docs: [{ label: { tr: "Katılım sertifikası", en: "Participation" }, image: "assets/img/certs/acm-teknolojide-kadin.jpg", url: "https://www.acmgedik.com/sertifika/dogrula/CERT-MMNX3KT2-W6P8Z1" }]
-    },
-    {
-      id: "acm-career-talks", group: "event", icon: "mic",
-      title: { tr: "ACM Tech & Career Talks #1", en: "ACM Tech & Career Talks #1" },
-      issuer: "ACM Gedik Student Chapter", date: { tr: "28 Şubat 2026", en: "28 Feb 2026" },
-      topic: { tr: "Söyleşi", en: "Talk" },
-      number: "CERT-MM6BUGO5-55ELSH",
-      docs: [{ label: { tr: "Katılım sertifikası", en: "Participation" }, image: "assets/img/certs/acm-career-talks.jpg", url: "https://www.acmgedik.com/sertifika/dogrula/CERT-MM6BUGO5-55ELSH" }]
-    },
-    {
-      id: "acm-fidan", group: "event", icon: "sprout",
-      title: { tr: "ACM Gedik ile Fidan Dikme Etkinliği", en: "Tree Planting with ACM Gedik" },
-      issuer: "ACM Gedik Student Chapter", date: { tr: "12 Aralık 2025", en: "12 Dec 2025" },
-      topic: { tr: "Gönüllülük", en: "Volunteering" },
-      number: "CERT-MJ3507ST-EQ4NZO",
-      docs: [{ label: { tr: "Katılım sertifikası", en: "Participation" }, image: "assets/img/certs/acm-fidan.jpg", url: "https://www.acmgedik.com/sertifika/dogrula/CERT-MJ3507ST-EQ4NZO" }]
-    },
-    {
-      id: "acm-tusas", group: "event", icon: "plane",
-      title: { tr: "TUSAŞ Teknik Gezisi", en: "Turkish Aerospace (TUSAŞ) Technical Visit" },
-      issuer: "ACM Gedik Student Chapter", date: { tr: "27 Kasım 2025", en: "27 Nov 2025" },
-      topic: { tr: "Teknik gezi", en: "Technical visit" },
-      number: "CERT-MIJ1A5MA-C92VZ0",
-      docs: [{ label: { tr: "Katılım sertifikası", en: "Participation" }, image: "assets/img/certs/acm-tusas.jpg", url: "https://www.acmgedik.com/sertifika/dogrula/CERT-MIJ1A5MA-C92VZ0" }]
     },
     {
       id: "mulakat-cv", group: "course", icon: "briefcase",
