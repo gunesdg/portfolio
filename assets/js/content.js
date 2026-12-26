@@ -46,12 +46,12 @@ window.PORTFOLIO = {
     code: [
       ["const", "ece", "{"],
       ["role", "'software engineer'"],
-      ["stack", "['Laravel', 'Next.js', 'Python']"],
+      ["stack", "['Laravel', 'Next.js', 'Python', 'Flutter']"],
       ["teknofest", "'2026 · 5th'"],
       ["curiosity", "true"]
     ],
     // CV dosyası. İngilizce CV hazırlarsan assets/cv/ klasörüne koyup en: satırını değiştir.
-    cv: { tr: "assets/cv/Ecegunes-Dag-CV.pdf", en: "assets/cv/Ecegunes-Dag-CV.pdf" }
+    cv: { tr: "assets/cv/Ecegunes-Dag-CV-2026-12.pdf", en: "assets/cv/Ecegunes-Dag-CV-2026-12.pdf" }
   },
 
   /* ---------------- İLETİŞİM ---------------- */
@@ -119,9 +119,10 @@ window.PORTFOLIO = {
   skills: [
     { title: { tr: "⌘ Web & backend", en: "⌘ Web & backend" }, text: { tr: "Sunucu tarafı uygulamalar, paneller ve API'ler.", en: "Server-side apps, dashboards and APIs." }, tags: ["PHP", "Laravel", "Blade", "FastAPI", "AdminLTE", { tr: "MVC mimarisi", en: "MVC architecture" }] },
     { title: { tr: "◈ Arayüz", en: "◈ Frontend" }, text: { tr: "Modern ve klasik web arayüzü teknolojileri.", en: "Modern and classic web UI technologies." }, tags: ["TypeScript", "React", "Next.js", "Vue.js", "jQuery", "HTML", "CSS", "Bootstrap"] },
-    { title: { tr: "✦ Yapay zekâ & veri", en: "✦ AI & data" }, text: { tr: "Metinden bilgi çıkarma ve belgeye dayalı soru-cevap sistemleri.", en: "Information extraction and document-grounded Q&A systems." }, tags: [{ tr: "Python", en: "Python" }, { tr: "Doğal Dil İşleme (NLP)", en: "Natural Language Processing" }, "RAG", "Streamlit"] },
+    { title: { tr: "✦ Yapay zekâ & veri", en: "✦ AI & data" }, text: { tr: "Metinden bilgi çıkarma, belgeye dayalı soru-cevap ve sıfırdan yapay sinir ağları.", en: "Information extraction, document-grounded Q&A and neural networks built from scratch." }, tags: [{ tr: "Python", en: "Python" }, { tr: "Doğal Dil İşleme (NLP)", en: "Natural Language Processing" }, "RAG", { tr: "Yapay sinir ağları (MLP)", en: "Neural networks (MLP)" }, "NumPy", "pandas", "Matplotlib", "Streamlit"] },
+    { title: { tr: "▢ Mobil", en: "▢ Mobile" }, text: { tr: "Flutter ile çevrimdışı da çalışan mobil uygulamalar.", en: "Flutter apps that also work offline." }, tags: ["Flutter", "Dart", "Firebase Cloud Firestore", "shared_preferences", "flutter_tts", "speech_to_text"] },
     { title: { tr: "▣ Masaüstü & diller", en: "▣ Desktop & languages" }, text: { tr: "Nesne yönelimli tasarım ve sistem odaklı programlama.", en: "Object-oriented design and systems-oriented programming." }, tags: ["C# (.NET)", "Windows Forms", "C", { tr: "C++ (akademik)", en: "C++ (academic)" }, { tr: "Python (algoritma)", en: "Python (algorithms)" }] },
-    { title: { tr: "⛁ Veritabanı & araçlar", en: "⛁ Databases & tooling" }, text: { tr: "Veri katmanı, sürüm kontrolü ve yayına alma.", en: "Data layer, version control and deployment." }, tags: ["MySQL", "PostgreSQL", "SQL Server", "SQLite", "Git / GitHub", "Docker", "Vercel"] },
+    { title: { tr: "⛁ Veritabanı & araçlar", en: "⛁ Databases & tooling" }, text: { tr: "Veri katmanı, sürüm kontrolü ve yayına alma.", en: "Data layer, version control and deployment." }, tags: ["SQL Server (T-SQL)", "MySQL", "PostgreSQL", "SQLite", { tr: "İlişkisel tasarım (3NF)", en: "Relational design (3NF)" }, "Git / GitHub", "Docker", "Vercel"] },
     { title: { tr: "✳ Çalışma biçimi", en: "✳ How I work" }, text: { tr: "Teknik becerilerimi tamamlayan yönlerim.", en: "Strengths that complement my technical skills." }, tags: [{ tr: "Problem çözme", en: "Problem solving" }, { tr: "Analitik düşünme", en: "Analytical thinking" }, { tr: "Takım çalışması", en: "Teamwork" }, { tr: "Zaman yönetimi", en: "Time management" }, { tr: "Gereksinim analizi", en: "Requirements analysis" }] }
   ],
 
@@ -165,29 +166,83 @@ window.PORTFOLIO = {
       links: { demo: "", code: "https://github.com/mehmetefeaytas/anatoliaAI" }
     },
     {
+      slug: "kardiyo-mlp",
+      title: { tr: "Kardiyo MLP", en: "Cardio MLP" },
+      subtitle: { tr: "Sıfırdan yapay sinir ağı ile kalp-damar hastalığı risk tahmini", en: "Cardiovascular disease risk prediction with a neural network built from scratch" },
+      categories: ["ai", "mobile"],
+      year: "2026",
+      featured: true,
+      badge: { tr: "Kütüphanesiz MLP", en: "No-library MLP" },
+      visual: "data",
+      image: "",
+      summary: { tr: "Hazır derin öğrenme kütüphanesi kullanmadan, ileri ve geri yayılımı zincir kuralıyla türetip NumPy ile kodladığımız 13-8-1 yapılı çok katmanlı algılayıcı. Kişi 13 klinik bulgusunu girip kalp-damar hastalığı olasılığını görebiliyor; bu bir teşhis değil, bilgi amaçlı bir risk tahmini.", en: "A 13-8-1 multilayer perceptron whose forward and backward passes we derived with the chain rule and coded in NumPy, without any deep-learning library. A user enters 13 clinical findings and sees the probability of cardiovascular disease; it is an informational risk estimate, not a diagnosis." },
+      role: { tr: "Mobil uygulama (v2.0) ve sunumda veri hazırlığı–model tasarımı", en: "Mobile app (v2.0); presented data preparation & model design" },
+      team: { tr: "4 kişilik ekip", en: "Team of 4" },
+      context: { tr: "Yapay Zekânın Matematik Temelleri dersi dönem projesi", en: "Mathematical Foundations of AI course project" },
+      contribution: { tr: "Uygulamanın 2.0 sürümünü Flutter ile baştan tasarlayıp geliştirdim: giriş, teşhis, sinir ağı, Model Lab ve ayarlar ekranları; model ağırlıklarını uygulamaya gömüp sonuçları eski sürümle test ettim, kodu GitHub'a ve APK'yı sürüm sayfasına yükledim. Sunumda veri hazırlığı, model tasarımı, aktivasyon, maliyet fonksiyonu ve gradyan inişi bölümlerini anlattım.", en: "I redesigned and rebuilt the app's version 2.0 in Flutter: welcome, diagnosis, neural network, Model Lab and settings screens; embedded the model weights, tested results against the earlier version, and published the code on GitHub with the APK as a release. In the presentation I covered data preparation, model design, activation, the cost function and gradient descent." },
+      highlights: [
+        { tr: "Yalnızca NumPy, pandas ve Matplotlib; 121 parametreli ağ sıfırdan kodlandı", en: "Only NumPy, pandas and Matplotlib; a 121-parameter network coded from scratch" },
+        { tr: "UCI Heart Disease (Cleveland) verisi: 297 hasta, 13 klinik bulgu", en: "UCI Heart Disease (Cleveland): 297 patients, 13 clinical findings" },
+        { tr: "Aşırı öğrenmeye karşı erken durdurma, 5 katlı çapraz doğrulama ve λ seçimi", en: "Early stopping, 5-fold cross-validation and λ tuning against overfitting" },
+        { tr: "İnternetsiz çalışan Flutter uygulaması: canlı risk hesabı, dokunarak incelenen 13-8-1 ağ, Model Lab, açık/koyu tema, büyük yazı ve Türkçe–İngilizce", en: "Offline Flutter app: live risk score, a tappable 13-8-1 network view, Model Lab, light/dark theme, large text and Turkish–English" }
+      ],
+      result: { tr: "5 katlı çapraz doğrulamada ortalama %83,48 (±3,52) doğruluk.", en: "Mean accuracy of 83.48% (±3.52) in 5-fold cross-validation." },
+      tech: ["Python", "NumPy", "pandas", "Matplotlib", { tr: "Yapay sinir ağları (MLP)", en: "Neural networks (MLP)" }, "Flutter", "Dart"],
+      links: { demo: "", code: "https://github.com/gunesdg/kardiyo-mlp" }
+    },
+    {
       slug: "unipath",
       title: { tr: "UNIPATH", en: "UNIPATH" },
       subtitle: { tr: "Akıllı kampüs navigasyon uygulaması", en: "Smart campus navigation app" },
       categories: ["mobile", "algo"],
       year: "2026",
       featured: true,
-      badge: { tr: "TÜBİTAK 2209-A", en: "TÜBİTAK 2209-A" },
+      badge: { tr: "TÜBİTAK 2209-A · Final projesi", en: "TÜBİTAK 2209-A · Final project" },
       visual: "mobile",
       image: "",
-      summary: { tr: "Kampüs dışı ve bina içi yönlendirme sağlayarak kullanıcıların hedeflerine kolayca ulaşmasını amaçlayan mobil navigasyon uygulaması.", en: "A mobile navigation app that guides users both across campus and inside buildings so they reach their destination easily." },
+      summary: { tr: "İstanbul Gedik Üniversitesi kampüsünde bina dışı ve bina içi sesli yol tarifi veren; dersliğin dolu olup olmadığını, hocanın ofiste mi derste mi olduğunu ve birimlerin açık olup olmadığını ders programına göre gösteren mobil navigasyon uygulaması.", en: "A mobile navigation app for the Istanbul Gedik University campus that gives spoken directions outdoors and inside buildings, and uses the timetable to show whether a classroom is in use, whether a lecturer is in their office or teaching, and whether offices are open." },
       role: { tr: "Tasarım ve geliştirme", en: "Design & development" },
-      team: null,
-      context: { tr: "TÜBİTAK 2209-A Üniversite Öğrencileri Araştırma Projeleri başvurusu", en: "TÜBİTAK 2209-A Undergraduate Research Projects application" },
+      team: { tr: "3 kişilik ekip", en: "Team of 3" },
+      context: { tr: "YAZ305 Mobil Uygulama dersi final projesi · TÜBİTAK 2209-A başvurusu", en: "YAZ305 Mobile Applications final project · TÜBİTAK 2209-A application" },
       contribution: { tr: "Projenin tasarım ve geliştirme çalışmalarında yer aldım; kampüs içi rota hesaplama, sesli yönlendirme ve verilerin yönetimine yönelik çözümler üzerinde çalıştım.", en: "I took part in design and development, working on in-campus route calculation, voice guidance and data management." },
       highlights: [
-        { tr: "Dijkstra ve A* algoritmalarıyla en kısa rota hesaplama", en: "Shortest-route calculation with Dijkstra and A*" },
-        { tr: "Hem kampüs dışı hem bina içi yönlendirme", en: "Both outdoor campus and indoor building navigation" },
-        { tr: "Sesli yönlendirme desteği", en: "Voice guidance support" },
-        { tr: "Firebase Cloud Firestore ile veri yönetimi", en: "Data management with Firebase Cloud Firestore" }
+        { tr: "Dijkstra (kampüs) ve A* (bina içi) ile tek parça birleşik rota; asansör tercihi", en: "One combined route with Dijkstra (campus) and A* (indoors); elevator preference" },
+        { tr: "Rota Planla ve \"Şu an neredeyim?\" ile rotanın bulunulan yerden yeniden hesaplanması", en: "Route planner and \"Where am I now?\" to recalculate from the current spot" },
+        { tr: "Ders programına göre canlı durum: dolu/boş derslik, hoca ofiste mi derste mi, birim mesai saatleri", en: "Live status from the timetable: busy/free rooms, lecturer in office or teaching, office hours" },
+        { tr: "Boş Derslik Bul, favori yerler ve kayıtlı rotalar (shared_preferences)", en: "Find a free room, favourite places and saved routes (shared_preferences)" },
+        { tr: "Sesle arama ve Türkçe sesli adım adım yol tarifi (speech_to_text, flutter_tts)", en: "Voice search and spoken Turkish turn-by-turn directions (speech_to_text, flutter_tts)" },
+        { tr: "Cloud Firestore'da 5 koleksiyon, 110 belge; internet yoksa önbellek ve uygulama içi yedekle çalışma", en: "5 Cloud Firestore collections, 110 documents; works offline from cache and a bundled backup" },
+        { tr: "3 bloğun 29 katı CustomPainter ile kodla çizildi; flutter test ile 91 otomatik test", en: "29 floors of 3 blocks drawn in code with CustomPainter; 91 automated tests with flutter test" }
       ],
       result: null,
-      tech: ["Flutter", "Dart", "Firebase Cloud Firestore", "Dijkstra", "A*"],
+      tech: ["Flutter", "Dart", "Firebase Cloud Firestore", "shared_preferences", "flutter_tts", "speech_to_text", "Material 3", "Dijkstra", "A*"],
       links: { demo: "", code: "" }
+    },
+    {
+      slug: "solea-ai",
+      title: { tr: "Solea AI", en: "Solea AI" },
+      subtitle: { tr: "Yapay zekâ uygulaması için abonelik yönetim sistemi", en: "Subscription management system for an AI app" },
+      categories: ["web", "analysis"],
+      year: "2026",
+      featured: true,
+      badge: { tr: "Veritabanı · Bireysel proje", en: "Database · Solo project" },
+      visual: "data",
+      image: "",
+      summary: { tr: "Kurgusal bir yapay zekâ uygulamasının kullanıcılarını, paketlerini, aboneliklerini, ödemelerini ve destek taleplerini yöneten veritabanı ve yönetim paneli. Veri SQL Server'da duruyor; panel gelir, iptal ve kullanım analizlerini doğrudan veritabanından hesaplıyor.", en: "A database and admin panel that manages the users, plans, subscriptions, payments and support tickets of a fictional AI app. The data lives in SQL Server, and the panel computes revenue, churn and usage analytics straight from the database." },
+      role: { tr: "Veritabanı tasarımı, backend ve arayüz", en: "Database design, backend & frontend" },
+      team: { tr: "Bireysel", en: "Solo" },
+      context: { tr: "Veritabanı dersi dönem projesi", en: "Database course project" },
+      contribution: { tr: "Projenin tamamını tek başıma yaptım: ER modeli ve şema, veri üretme ve temizleme betikleri, T-SQL sorguları, Flask API, React arayüzü, testler, rapor ve README.", en: "I built the whole project on my own: ER model and schema, data generation and cleaning scripts, T-SQL queries, Flask API, React frontend, tests, report and README." },
+      highlights: [
+        { tr: "3NF'de 18 tablo; bire bir, bire çok ve çoka çok ilişkiler; PK, FK, NOT NULL, UNIQUE, CHECK ve DEFAULT kısıtları", en: "18 tables in 3NF; one-to-one, one-to-many and many-to-many relations; PK, FK, NOT NULL, UNIQUE, CHECK and DEFAULT constraints" },
+        { tr: "Yaklaşık 280 bin kayıtlık sentetik veri; hatalı ve tekrar eden 138 kayıt temizlenip loglandı", en: "About 280k synthetic records; 138 faulty or duplicate records cleaned and logged" },
+        { tr: "30 SELECT ve 16 CRUD sorgusu, 17 ileri düzey analiz, görünümler ve 10'dan fazla iş kuralı", en: "30 SELECT and 16 CRUD queries, 17 advanced analyses, views and 10+ business rules" },
+        { tr: "KPI'lar ve gelir, iptal, kohort grafikleriyle yönetim paneli; CRUD ekranları, filtreler ve SQL sorgu paneli", en: "Admin dashboard with KPIs and revenue, churn and cohort charts; CRUD screens, filters and a SQL query panel" },
+        { tr: "56 test senaryosunun hepsi başarılı; ER diyagramı, rapor ve veritabanı yedeği depoda", en: "All 56 test scenarios pass; ER diagram, report and database backup in the repo" }
+      ],
+      result: null,
+      tech: ["SQL Server (T-SQL)", "Python", "Flask", "pyodbc", "React", "TypeScript", "Vite", "Tailwind CSS"],
+      links: { demo: "", code: "https://github.com/gunesdg/solea-ai" }
     },
     {
       slug: "my-admin",
