@@ -111,9 +111,29 @@
   }
 
   /* ---------- Yetenekler ---------- */
+  /* Bir beceri etiketini proje teknolojileriyle eşleştirmek için anahtarlar:
+     "SQL Server (T-SQL)" → ["sql server (t-sql)", "sql server", "t-sql"] */
+  const techKeys = x => {
+    const s = String(t(x) || "").toLocaleLowerCase("tr-TR").trim();
+    const keys = new Set([s]);
+    const m = /^(.*?)\s*\((.*)\)\s*$/.exec(s);
+    if (m) { keys.add(m[1].trim()); m[2].split(/[,/]/).forEach(k => keys.add(k.trim())); }
+    return [...keys].filter(Boolean);
+  };
+  const projectsUsing = tag => {
+    const want = new Set(techKeys(tag));
+    return D.projects.filter(p => (p.tech || []).some(x => techKeys(x).some(k => want.has(k))));
+  };
   function renderSkills() {
-    bind("skills").innerHTML = D.skills.map(s => `
-      <article class="skill-card"><h3>${tx(s.title)}</h3><p>${tx(s.text)}</p>${tags(s.tags)}</article>`).join("");
+    bind("skills").innerHTML = D.skills.map(s => {
+      // skills[].projects verilmişse o sıra kullanılır; yoksa teknolojilerden otomatik bulunur.
+      const used = [];
+      if (Array.isArray(s.projects)) s.projects.forEach(slug => { const p = D.projects.find(x => x.slug === slug); if (p) used.push(p); });
+      else (s.tags || []).forEach(tag => projectsUsing(tag).forEach(p => { if (!used.includes(p)) used.push(p); }));
+      const usedHtml = used.length ? `<div class="skill-used"><span>${esc(u("skill_used_in"))}</span>${used.map(p => `<a href="#proje-${esc(p.slug)}">${tx(p.title)}</a>`).join("")}</div>` : "";
+      return `
+      <article class="skill-card"><h3>${tx(s.title)}</h3><p>${tx(s.text)}</p>${tags(s.tags)}${usedHtml}</article>`;
+    }).join("");
   }
 
   /* ---------- Proje çizimleri ---------- */
@@ -130,10 +150,11 @@
   };
   const visualOf = (p, i) => mocks[p.visual] ? p.visual : ["web", "mobile", "data", "terminal"][i % 4];
   const projectLinks = p => {
-    const demo = safeUrl(p.links?.demo), code = safeUrl(p.links?.code);
-    if (!demo && !code) return "";
+    const demo = safeUrl(p.links?.demo), code = safeUrl(p.links?.code), release = safeUrl(p.links?.release);
+    if (!demo && !code && !release) return "";
     return `<div class="project-links">
       ${demo ? `<a class="link-btn" href="${esc(demo)}" target="_blank" rel="noopener">${icon("external-link")} ${esc(u("demo"))}</a>` : ""}
+      ${release ? `<a class="link-btn" href="${esc(release)}" target="_blank" rel="noopener">${icon("download")} ${esc(u("release"))}</a>` : ""}
       ${code ? `<a class="link-btn code" href="${esc(code)}" target="_blank" rel="noopener">${icon("github")} ${esc(u("code"))}</a>` : ""}
     </div>`;
   };
@@ -204,7 +225,9 @@
     const blocks = [
       block(++k, "pp_what", `<h2>${esc(u("pp_what"))}</h2><p>${tx(p.summary)}</p>`),
       t(p.contribution) ? block(++k, "pp_contribution", `<h2>${esc(u("pp_contribution"))}</h2><p>${tx(p.contribution)}</p>`) : "",
+      (p.challenges || []).length ? block(++k, "pp_challenges", `<h2>${esc(u("pp_challenges"))}</h2><div class="pp-challenges">${p.challenges.map(c => `<div class="pp-challenge"><p><b>${esc(u("pp_problem"))}:</b> ${tx(c.problem)}</p><p><b>${esc(u("pp_solution"))}:</b> ${tx(c.solution)}</p></div>`).join("")}</div>`) : "",
       (p.highlights || []).length ? block(++k, "pp_highlights", `<h2>${esc(u("pp_highlights"))}</h2><ul class="pp-list">${p.highlights.map((h, j) => `<li><span class="n">${j + 1}</span><span>${tx(h)}</span></li>`).join("")}</ul>`) : "",
+      (p.gallery || []).filter(g => safeUrl(g.src)).length ? block(++k, "pp_gallery", `<h2>${esc(u("pp_gallery"))}</h2><div class="pp-gallery">${p.gallery.filter(g => safeUrl(g.src)).map(g => `<figure><a href="${esc(g.src)}" target="_blank" rel="noopener"><img src="${esc(g.src)}" alt="${esc(t(g.caption) || t(p.title))}" loading="lazy"></a>${t(g.caption) ? `<figcaption>${tx(g.caption)}</figcaption>` : ""}</figure>`).join("")}</div>`) : "",
       t(p.result) ? block(++k, "pp_result", `<h2>${icon("trophy")} ${esc(u("pp_result"))}</h2><p>${tx(p.result)}</p>`, "result") : ""
     ].join("");
     const mini = (q, label) => {
