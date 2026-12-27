@@ -325,7 +325,7 @@ window.PORTFOLIO = {
       featured: false,
       badge: null,
       visual: "graph",
-      image: "",
+      image: "assets/img/projects/sinav-cakisma-grafi.jpg",
       summary: { tr: "Ayrık matematik kısıtlarına uygun, DSATUR ve Bipartite Matching algoritmalarıyla çalışan sıfır çakışmalı ders ve sınav takvimi otomasyonu.", en: "A zero-conflict course and exam timetable generator built on discrete-math constraints using DSATUR and bipartite matching." },
       role: null, team: null,
       context: { tr: "Ayrık Matematik", en: "Discrete Mathematics" },
@@ -340,6 +340,9 @@ window.PORTFOLIO = {
       challenges: [
         { problem: { tr: "Aynı öğrencisi ya da hocası olan dersler aynı saate düşmemeliydi; basit sıralamayla renklendirme gereğinden fazla zaman dilimi kullanabiliyordu.", en: "Courses sharing students or a lecturer couldn't fall in the same slot, and naive greedy colouring could use more time slots than needed." }, solution: { tr: "Dersleri düğüm, çakışmaları kenar olarak modelledim; Greedy ile DSATUR'u karşılaştırdım ve en kısıtlı dersi önce yerleştiren DSATUR'u kullandım.", en: "I modelled courses as vertices and conflicts as edges, compared Greedy with DSATUR, and used DSATUR, which places the most constrained course first." } },
         { problem: { tr: "Zaman dilimi bulunsa bile dersliklerin kapasitesi her derse yetmiyordu.", en: "Even with a time slot found, room capacity didn't fit every course." }, solution: { tr: "Her zaman diliminde ders–derslik atamasını kapasite kısıtlı bipartite matching ile yaptım.", en: "Within each slot I assigned courses to rooms with capacity-constrained bipartite matching." } }
+      ],
+      gallery: [
+        { src: "assets/img/projects/sinav-cakisma-grafi.jpg", caption: { tr: "Çakışma grafı: 5 ders, 10 çakışma; DSATUR ve Greedy aynı sonuca, 5 zaman dilimine ulaşıyor", en: "Conflict graph: 5 courses and 10 conflicts; DSATUR and Greedy both reach 5 time slots" } }
       ],
       links: { demo: "", code: "https://github.com/gunesdg/GraphColoring-ExamScheduler" }
     },
