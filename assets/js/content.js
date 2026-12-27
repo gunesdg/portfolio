@@ -170,6 +170,12 @@ window.PORTFOLIO = {
         { problem: { tr: "Yeni uygulamayı yazarken modelin kaynak kodu elimizde değildi; ağırlıklar yalnızca eski APK'nın içinde duruyordu.", en: "When writing the new app we didn't have the model's source code; the weights only existed inside the old APK." }, solution: { tr: "Ağırlıkları ve standardizasyon değerlerini APK'dan çıkarıp uygulamaya gömdüm; iki test hastasında eski sürümle aynı sonucu (%67,57 ve %97,15) verdiğini otomatik testlerle doğruladım.", en: "I extracted the weights and standardisation values from the APK and embedded them in the app, then verified with automated tests that two test patients give the same results as the old version (67.57% and 97.15%)." } }
       ],
       gallery: [
+        { src: "assets/img/projects/kardiyo-ana-ekran.jpg", phone: true, caption: { tr: "Ana ekran: 13 soruluk hesap ve modelin özeti", en: "Home screen: the 13-question check and a model summary" } },
+        { src: "assets/img/projects/kardiyo-teshis.jpg", phone: true, caption: { tr: "Teşhis: olasılık her cevapta yeniden hesaplanıyor, eşik seçilebiliyor", en: "Diagnosis: the probability updates with every answer, with a selectable threshold" } },
+        { src: "assets/img/projects/kardiyo-sinir-agi.jpg", phone: true, caption: { tr: "Sinir ağı: 13-8-1 ağda sinyalin yolu, nörona dokununca ayrıntı", en: "Neural network: the signal's path through the 13-8-1 network, with details per neuron" } },
+        { src: "assets/img/projects/kardiyo-hesap-adimlari.jpg", phone: true, caption: { tr: "Hesap adım adım: standartlaştırmadan karara 5 adım ve Z-skor tablosu", en: "Step by step: five steps from standardisation to decision, plus a z-score table" } },
+        { src: "assets/img/projects/kardiyo-model-lab.jpg", phone: true, caption: { tr: "Model Lab: doğruluk kıyaslaması ve eğitim ayarları", en: "Model Lab: accuracy comparison and training settings" } },
+        { src: "assets/img/projects/kardiyo-ayarlar.jpg", phone: true, caption: { tr: "Ayarlar: tema, yazı boyutu, yüksek kontrast ve dil", en: "Settings: theme, text size, high contrast and language" } },
         { src: "assets/img/projects/kardiyo-ilk-egitim.jpg", caption: { tr: "İlk eğitim: 200. turdan sonra test kaybı yükseliyor", en: "First run: test loss climbs after epoch 200" } },
         { src: "assets/img/projects/kardiyo-erken-durdurma.jpg", caption: { tr: "Final model: λ = 5,0 ve 351. epoch'ta erken durdurma", en: "Final model: λ = 5.0 and early stopping at epoch 351" } }
       ],
