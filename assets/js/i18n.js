@@ -120,7 +120,7 @@ window.UI = {
   back: { tr: "Yazılara dön", en: "Back to posts" },
   not_found: { tr: "Bu yazı bulunamadı.", en: "This post could not be found." },
 
-  contact_kicker: { tr: "08 / BAĞLANTI KURALIM", en: "08 / LET'S CONNECT" },
+  contact_kicker: { tr: "07 / BAĞLANTI KURALIM", en: "07 / LET'S CONNECT" },
   contact_title: { tr: "Birlikte ne inşa edebiliriz?", en: "What could we build together?" },
   contact_text: { tr: "Staj, iş birliği ya da yalnızca bir fikir alışverişi için bana ulaşabilirsin. Genellikle birkaç gün içinde yanıt veririm.", en: "Reach out for internships, collaboration or simply to exchange ideas. I usually reply within a few days." },
   footer_made: { tr: "Merakla tasarlandı, özenle geliştirildi.", en: "Designed with curiosity, built with care." },

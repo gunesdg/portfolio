@@ -127,3 +127,4 @@ main section{scroll-margin-top:90px}.section{padding:100px 0}.section-head{displ
 .skill-used{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:16px;padding-top:14px;border-top:1.5px dashed var(--ink);font-size:13px;font-weight:800}.skill-used span{width:100%;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.skill-used a{text-decoration:underline;text-underline-offset:3px}.skill-used a:hover{color:var(--purple)}
 
 .pp-gallery+.pp-gallery{margin-top:22px}.pp-gallery.phones{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.pp-gallery.phones img{aspect-ratio:auto;height:auto}
+#blog[hidden],a[href="#blog"][hidden]{display:none!important}

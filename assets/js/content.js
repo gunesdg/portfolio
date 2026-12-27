@@ -622,5 +622,9 @@ window.PORTFOLIO = {
       }
     }
   */
-  posts: []
+  posts: [],
+
+  // Yazılar bölümü: true yapınca bölüm ve menü bağlantısı yeniden görünür.
+  // (Açarsan i18n.js'te iletişim başlığını "08 /" olarak geri al.)
+  showBlog: false
 };

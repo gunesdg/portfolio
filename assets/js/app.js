@@ -507,7 +507,15 @@
   });
 
   /* ---------- Başlat ---------- */
+  function applyBlogVisibility() {
+    const off = D.showBlog === false;
+    const sec = document.getElementById("blog");
+    if (sec) sec.hidden = off;
+    document.querySelectorAll('a[href="#blog"]').forEach(a => { a.hidden = off; });
+  }
+
   function renderAll() {
+    applyBlogVisibility();
     renderStatic(); renderHero(); renderAbout(); renderResume(); renderSkills();
     renderFilters(); renderProjects(); renderAchievements(); renderCertFilters(); renderCerts(); renderPosts(); renderContact();
     if (currentProject) renderProjectPage(currentProject);
