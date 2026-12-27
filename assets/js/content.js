@@ -89,8 +89,8 @@ window.PORTFOLIO = {
       date: { tr: "2026", en: "2026" },
       title: { tr: "Yarı Zamanlı Öğrenci Geliştirici · İstanbul Gedik Üniversitesi Yazılım Ofisi", en: "Part-time Student Developer · Istanbul Gedik University Software Office" },
       points: [
-        { tr: "Laravel'i öğrenmem için verilen bir görev kapsamında, PHP & Laravel ile admin ve kullanıcı panelli bir görev takip uygulaması geliştirdim.", en: "As an assignment to learn Laravel, built a task-tracking app with separate admin and user panels using PHP & Laravel." },
-        { tr: "Görev, mesajlaşma ve yetkilendirme modüllerini 3–4 haftada uçtan uca kodlayıp MySQL ile entegre ettim.", en: "Delivered task, messaging and authorization modules end-to-end in 3–4 weeks, integrated with MySQL." },
+        { tr: "Laravel'i öğrenmem için verilen bir görev kapsamında, admin ve kullanıcı panelli bir görev takip uygulamasını önce saf PHP ve SQLite ile yazdım, ardından Laravel (MVC) ve MySQL'e taşıdım.", en: "As an assignment to learn Laravel, built a task-tracking app with separate admin and user panels, first in plain PHP with SQLite, then moved it to Laravel (MVC) and MySQL." },
+        { tr: "Görev, mesajlaşma ve yetkilendirme modüllerini 3–4 haftada uçtan uca kodladım.", en: "Delivered task, messaging and authorization modules end-to-end in 3–4 weeks." },
         { tr: "Mentör ve yapay zekâ desteğiyle kod yapısını iyileştirip ofisin proje standartlarına uyum sağladım.", en: "Improved code structure with mentor and AI support, aligning with the office's project standards." }
       ],
       tags: ["PHP", "Laravel", "MySQL"]
@@ -293,15 +293,15 @@ window.PORTFOLIO = {
       role: { tr: "Yarı zamanlı öğrenci geliştirici", en: "Part-time student developer" },
       team: null,
       context: { tr: "Yazılım Ofisi'nde Laravel öğrenme görevi", en: "Laravel learning assignment at the Software Office" },
-      contribution: { tr: "İstanbul Gedik Üniversitesi Yazılım Ofisi'nde yarı zamanlı çalışırken Laravel'i öğrenmem için verilen bir görevdi. PHP ile yazılmış uygulamayı Laravel'e taşıdım. Görev yönetimi, kullanıcı yetkilendirme, profil ve mesajlaşma modülleri üzerinde çalışarak veritabanı işlemleri ve MVC mimarisi konusunda deneyim kazandım.", en: "This was an assignment given to me to learn Laravel while working part-time at the Istanbul Gedik University Software Office. I migrated a PHP application to Laravel, building task management, authorization, profile and messaging modules and gaining hands-on experience with database operations and MVC." },
+      contribution: { tr: "İstanbul Gedik Üniversitesi Yazılım Ofisi'nde yarı zamanlı çalışırken Laravel'i öğrenmem için verilen bir görevdi. Uygulamayı önce saf PHP ve SQLite ile yazdım, ardından Laravel (MVC) ve MySQL'e taşıdım. Görev yönetimi, kullanıcı yetkilendirme, profil ve mesajlaşma modülleri üzerinde çalışarak veritabanı işlemleri ve MVC mimarisi konusunda deneyim kazandım. GitHub'daki depo, uygulamanın PHP ve SQLite ile yazılmış sürümünü içeriyor.", en: "This was an assignment given to me to learn Laravel while working part-time at the Istanbul Gedik University Software Office. I first wrote the app in plain PHP with SQLite, then moved it to Laravel (MVC) and MySQL. Working on task management, authorization, profile and messaging modules gave me hands-on experience with database operations and MVC. The GitHub repository contains the version written in PHP with SQLite." },
       highlights: [
         { tr: "Admin ve kullanıcı için iki ayrı panel", en: "Two separate panels for admins and users" },
         { tr: "Görev, mesajlaşma ve yetkilendirme modülleri 3–4 haftada uçtan uca", en: "Task, messaging and authorization modules delivered end-to-end in 3–4 weeks" },
         { tr: "Saf PHP'den Laravel'e (MVC) geçiş", en: "Migration from plain PHP to Laravel (MVC)" },
-        { tr: "MySQL veritabanı entegrasyonu", en: "MySQL database integration" }
+        { tr: "Sonradan Laravel ve MySQL'e taşındı", en: "Later moved to Laravel and MySQL" }
       ],
       result: null,
-      tech: ["PHP", "Laravel", "MySQL", "SQL", "AdminLTE", "Bootstrap", "Blade", "PDO"],
+      tech: ["PHP", "SQLite", "PDO", "SQL", "AdminLTE", "Bootstrap"],
       challenges: [
         { problem: { tr: "Her kullanıcı yalnızca kendi görevlerini görmeli ve değiştirebilmeliydi; adresteki görev numarasını değiştiren biri başkasının görevine ulaşabilirdi.", en: "Each user had to see and change only their own tasks; someone editing the task id in the URL could reach another user's task." }, solution: { tr: "Görevleri okuyan, güncelleyen ve silen her sorguya oturumdaki kullanıcının kimliğini koşul olarak ekledim; böylece başkasının görevine dokunan bir istek hiçbir kaydı etkilemiyor.", en: "I added the signed-in user's id as a condition to every query that reads, updates or deletes tasks, so a request aimed at someone else's task affects no rows." } },
         { problem: { tr: "Yönetici bir kullanıcıyı pasif yaptığında ya da rolünü değiştirdiğinde, o kullanıcının açık oturumu eski yetkilerle çalışmaya devam edebilirdi.", en: "When an admin deactivated a user or changed their role, that user's open session could keep working with the old permissions." }, solution: { tr: "Rolü ve aktiflik durumunu oturumda saklamak yerine her istekte veritabanından okudum; pasif ya da silinmiş kullanıcının oturumu hemen düşüyor. Yöneticinin kendi hesabını pasif yapması ya da silmesi de engelli.", en: "Instead of keeping the role and active flag in the session, I read them from the database on every request, so an inactive or deleted user is signed out at once. Admins also can't deactivate or delete their own account." } },
