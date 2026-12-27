@@ -302,6 +302,12 @@ window.PORTFOLIO = {
       ],
       result: null,
       tech: ["PHP", "Laravel", "MySQL", "SQL", "AdminLTE", "Bootstrap", "Blade", "PDO"],
+      challenges: [
+        { problem: { tr: "Her kullanıcı yalnızca kendi görevlerini görmeli ve değiştirebilmeliydi; adresteki görev numarasını değiştiren biri başkasının görevine ulaşabilirdi.", en: "Each user had to see and change only their own tasks; someone editing the task id in the URL could reach another user's task." }, solution: { tr: "Görevleri okuyan, güncelleyen ve silen her sorguya oturumdaki kullanıcının kimliğini koşul olarak ekledim; böylece başkasının görevine dokunan bir istek hiçbir kaydı etkilemiyor.", en: "I added the signed-in user's id as a condition to every query that reads, updates or deletes tasks, so a request aimed at someone else's task affects no rows." } },
+        { problem: { tr: "Yönetici bir kullanıcıyı pasif yaptığında ya da rolünü değiştirdiğinde, o kullanıcının açık oturumu eski yetkilerle çalışmaya devam edebilirdi.", en: "When an admin deactivated a user or changed their role, that user's open session could keep working with the old permissions." }, solution: { tr: "Rolü ve aktiflik durumunu oturumda saklamak yerine her istekte veritabanından okudum; pasif ya da silinmiş kullanıcının oturumu hemen düşüyor. Yöneticinin kendi hesabını pasif yapması ya da silmesi de engelli.", en: "Instead of keeping the role and active flag in the session, I read them from the database on every request, so an inactive or deleted user is signed out at once. Admins also can't deactivate or delete their own account." } },
+        { problem: { tr: "Tek kullanıcılı ilk sürümdeki görevler çok kullanıcılı yapıya geçerken sahipsiz kalıyordu ve eski durum adları yenileriyle uyuşmuyordu.", en: "Moving from the single-user first version to multiple users left existing tasks without an owner, and old status names didn't match the new ones." }, solution: { tr: "Tek bir işlem (transaction) içinde çalışan bir geçiş betiği yazdım: görev tablosuna kullanıcı sütununu ekliyor, sahipsiz görevleri ilk yöneticiye atıyor ve eski durum adlarını güncelliyor. Betik birden fazla çalıştırılsa da veriyi bozmuyor.", en: "I wrote a migration script that runs in a single transaction: it adds the owner column to the tasks table, assigns ownerless tasks to the first admin and renames old statuses. Running it more than once doesn't damage the data." } },
+        { problem: { tr: "Formlar, başka bir siteden gönderilen sahte isteklere ve parola güvenliği sorunlarına açık olmamalıydı.", en: "Forms had to be safe from forged requests sent from another site, and passwords had to be stored safely." }, solution: { tr: "Her forma oturuma bağlı bir CSRF anahtarı ekleyip sabit süreli karşılaştırmayla doğruladım; parolaları hash'leyerek sakladım, tüm sorgularda hazır ifadeler (prepared statements) kullandım. Yönetici hesabı oluşturma ve parola sıfırlama yalnızca terminalden çalışıyor.", en: "I added a session-bound CSRF token to every form and checked it with a constant-time comparison, stored passwords hashed and used prepared statements for every query. Creating an admin account and resetting a password only work from the terminal." } }
+      ],
       links: { demo: "", code: "https://github.com/gunesdg/my-admin" }
     },
     {
@@ -351,6 +357,11 @@ window.PORTFOLIO = {
       ],
       result: null,
       tech: ["C# (.NET Framework)", "Windows Forms", "SQL Server", "ADO.NET"],
+      challenges: [
+        { problem: { tr: "Öğrenci ekleme ve güncelleme için iki ayrı form yazmak aynı kodu iki kez tekrarlamak demekti.", en: "Separate forms for adding and editing a student would have meant writing the same code twice." }, solution: { tr: "Tek bir form kullandım: form bir öğrenci numarasıyla açılırsa kaydı veritabanından yükleyip güncelliyor, numarasız açılırsa yeni kayıt ekliyor.", en: "I used one form: opened with a student id it loads that record and updates it, opened without one it adds a new record." } },
+        { problem: { tr: "Ekleme, güncelleme ya da silmeden sonra tablodaki liste eski kalabiliyordu.", en: "After an add, edit or delete, the list in the table could go stale." }, solution: { tr: "Her işlemden sonra listeyi veritabanından yeniden okuyup tabloyu baştan doldurdum; güncelle ve sil düğmelerini doğrudan tablo satırına koyup tıklanan sütuna göre ilgili işlemi çalıştırdım.", en: "After every operation I re-read the list from the database and refilled the table. I put the edit and delete buttons right in each row and ran the matching operation based on the clicked column." } },
+        { problem: { tr: "Veritabanı bağlantılarının açık kalmaması ve kullanıcı girdisinin SQL sorgusunu bozamaması gerekiyordu.", en: "Database connections must not be left open, and user input must not be able to break the SQL query." }, solution: { tr: "Bağlantıyı tek bir sınıfta topladım ve her işlemi using bloğu içinde açıp kapattım; tüm sorgularda değerleri parametre olarak gönderdim.", en: "I kept the connection in a single class, opened and closed it inside a using block for every operation, and passed all values as query parameters." } }
+      ],
       links: { demo: "", code: "https://github.com/gunesdg/Ogrenci-Yonetim-Sistemi" }
     },
     {
@@ -373,6 +384,9 @@ window.PORTFOLIO = {
       ],
       result: null,
       tech: ["VS Code", "Git / GitHub", "Vercel"],
+      challenges: [
+        { problem: { tr: "Başkası tarafından yazılmış açık kaynak bir yapay zekâ altyapısını kendi ortamımda çalışır hâle getirip yayına almam gerekiyordu.", en: "I needed to get an open-source AI backend written by someone else running in my own environment and then ship it." }, solution: { tr: "Kaynak kodu inceleyip backend yapılandırmasını kendi ortamıma göre ayarladım, arayüzü kişiselleştirdim ve değişiklikleri Git ile yöneterek uygulamayı Vercel'de yayına aldım.", en: "I studied the source code, configured the backend for my environment, customised the interface, and shipped the app on Vercel while managing changes with Git." } }
+      ],
       links: { demo: "", code: "" }
     },
     {
@@ -395,6 +409,9 @@ window.PORTFOLIO = {
       ],
       result: null,
       tech: ["Python", "Streamlit", "RAG", "Git", "Vercel"],
+      challenges: [
+        { problem: { tr: "Genel amaçlı bir dil modeli yönetmelikler hakkında kulağa doğru gelen ama belgede olmayan yanıtlar uydurabiliyordu.", en: "A general-purpose language model could make up answers about regulations that sounded right but weren't in the documents." }, solution: { tr: "Asistanı kapalı bir veri setiyle, RAG yaklaşımıyla kurdum: yanıtlar yalnızca üniversitenin mevzuat belgelerinden çıkarılan bağlama dayanarak üretiliyor.", en: "I built the assistant on a closed dataset with a RAG approach, so answers are generated only from context taken from the university's regulation documents." } }
+      ],
       links: { demo: "", code: "" }
     },
     {
