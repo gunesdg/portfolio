@@ -227,7 +227,7 @@ window.PORTFOLIO = {
       featured: true,
       badge: { tr: "TÜBİTAK 2209-A · Final projesi", en: "TÜBİTAK 2209-A · Final project" },
       visual: "mobile",
-      image: "",
+      image: "assets/img/projects/unipath-kapak.jpg",
       summary: { tr: "İstanbul Gedik Üniversitesi kampüsünde bina dışı ve bina içi sesli yol tarifi veren; dersliğin dolu olup olmadığını, hocanın ofiste mi derste mi olduğunu ve birimlerin açık olup olmadığını ders programına göre gösteren mobil navigasyon uygulaması.", en: "A mobile navigation app for the Istanbul Gedik University campus that gives spoken directions outdoors and inside buildings, and uses the timetable to show whether a classroom is in use, whether a lecturer is in their office or teaching, and whether offices are open." },
       role: { tr: "Tasarım ve geliştirme", en: "Design & development" },
       team: { tr: "3 kişilik ekip", en: "Team of 3" },
@@ -249,6 +249,15 @@ window.PORTFOLIO = {
         { problem: { tr: "Bina içinde GPS güvenilir çalışmıyor; kullanıcının nerede olduğunu otomatik bilemiyorduk.", en: "GPS isn't reliable indoors, so we couldn't know automatically where the user was." }, solution: { tr: "Başlangıç noktasını kullanıcının seçtiği \"Rota Planla\" ekranını ve \"Şu an neredeyim?\" düğmesini ekledik; kaybolan kullanıcı yerini seçince rota oradan yeniden hesaplanıyor.", en: "We added a \"Plan Route\" screen where the user picks the start, plus a \"Where am I now?\" button; when a lost user picks their spot, the route is recalculated from there." } },
         { problem: { tr: "Kampüsteki yol ile bina içindeki koridorlar ayrı yapılardı; tek bir rota vermek gerekiyordu.", en: "Campus paths and indoor corridors were separate structures, yet users needed one route." }, solution: { tr: "Bina içinde A*, kampüs yolunda Dijkstra kullanıp üç parçayı (çıkılan bina, kampüs, varılan bina) tek rotada birleştirdik; asansör tercihi ve sağ/sol dönüş tarifi de bu rotadan üretiliyor.", en: "We used A* indoors and Dijkstra on campus paths and stitched the three legs (start building, campus, destination building) into one route; elevator preference and left/right turn directions are generated from it." } },
         { problem: { tr: "İnternet olmadığında uygulamanın boş kalmaması gerekiyordu.", en: "The app couldn't go blank without an internet connection." }, solution: { tr: "Veriyi üç katmandan okuduk: önce Cloud Firestore, yoksa son okunan önbellek, o da yoksa uygulamanın içindeki JSON yedeği.", en: "We read data in three layers: Cloud Firestore first, then the last cached copy, then a JSON backup bundled in the app." } }
+      ],
+      gallery: [
+        { src: "assets/img/projects/unipath-acilis.jpg", phone: true, caption: { tr: "Açılış ekranı", en: "Splash screen" } },
+        { src: "assets/img/projects/unipath-ana-sayfa.jpg", phone: true, caption: { tr: "Ana sayfa: arama, hızlı işlemler ve şu anki konum", en: "Home: search, quick actions and current location" } },
+        { src: "assets/img/projects/unipath-binalar.jpg", phone: true, caption: { tr: "Binalar ve yakın noktalar", en: "Buildings and nearby places" } },
+        { src: "assets/img/projects/unipath-rota-planla.jpg", phone: true, caption: { tr: "Rota planla: başlangıç ve varış, asansörlü erişilebilir rota seçeneği", en: "Route planner: start and destination, with an accessible elevator option" } },
+        { src: "assets/img/projects/unipath-kampus-haritasi.jpg", phone: true, caption: { tr: "Kampüs haritası: binalar ve önemli noktalar şematik görünümde", en: "Campus map: buildings and key spots in a schematic view" } },
+        { src: "assets/img/projects/unipath-bos-derslik.jpg", phone: true, caption: { tr: "Boş derslik bul: seçilen saatte boş olan sınıflar", en: "Free classroom finder: rooms that are free at the chosen time" } },
+        { src: "assets/img/projects/unipath-ayarlar.jpg", phone: true, caption: { tr: "Ayarlar: asansör tercihi, sesli yol tarifi ve tema", en: "Settings: elevator preference, spoken directions and theme" } }
       ],
       links: { demo: "", code: "" }
     },
