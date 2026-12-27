@@ -123,7 +123,7 @@ window.PORTFOLIO = {
     { title: { tr: "▢ Mobil", en: "▢ Mobile" }, text: { tr: "Flutter ile çevrimdışı da çalışan mobil uygulamalar.", en: "Flutter apps that also work offline." }, tags: ["Flutter", "Dart", "Firebase Cloud Firestore", "shared_preferences", "flutter_tts", "speech_to_text"], projects: ["kardiyo-mlp", "unipath"] },
     { title: { tr: "▣ Masaüstü & diller", en: "▣ Desktop & languages" }, text: { tr: "Nesne yönelimli tasarım ve sistem odaklı programlama.", en: "Object-oriented design and systems-oriented programming." }, tags: ["C# (.NET)", "Windows Forms", "C", { tr: "C++ (akademik)", en: "C++ (academic)" }, { tr: "Python (algoritma)", en: "Python (algorithms)" }], projects: ["ogrenci-yonetim-sistemi", "masaustu-prototipleri", "sinav-cizelgeleyici"] },
     { title: { tr: "⛁ Veritabanı & araçlar", en: "⛁ Databases & tooling" }, text: { tr: "Veri katmanı, sürüm kontrolü ve yayına alma.", en: "Data layer, version control and deployment." }, tags: ["SQL Server (T-SQL)", "MySQL", "PostgreSQL", "SQLite", { tr: "İlişkisel tasarım (3NF)", en: "Relational design (3NF)" }, "Git / GitHub", "Docker", "Vercel"], projects: ["solea-ai", "ogrenci-yonetim-sistemi", "my-admin", "anatolia-ai", "sinav-cizelgeleyici", "ai-platform-dagitimi", "mevzuat-asistani"] },
-    { title: { tr: "✳ Çalışma biçimi", en: "✳ How I work" }, text: { tr: "Teknik becerilerimi tamamlayan yönlerim.", en: "Strengths that complement my technical skills." }, tags: [{ tr: "Problem çözme", en: "Problem solving" }, { tr: "Analitik düşünme", en: "Analytical thinking" }, { tr: "Takım çalışması", en: "Teamwork" }, { tr: "Zaman yönetimi", en: "Time management" }, { tr: "Gereksinim analizi", en: "Requirements analysis" }], projects: ["akilli-ev-analizi", "anatolia-ai", "unipath"] }
+    { title: { tr: "✳ Çalışma biçimi", en: "✳ How I work" }, text: { tr: "Teknik becerilerimi tamamlayan yönlerim.", en: "Strengths that complement my technical skills." }, tags: [{ tr: "Problem çözme", en: "Problem solving" }, { tr: "Analitik düşünme", en: "Analytical thinking" }, { tr: "Takım çalışması", en: "Teamwork" }, { tr: "Zaman yönetimi", en: "Time management" }, { tr: "Gereksinim analizi", en: "Requirements analysis" }], projects: ["anatolia-ai", "unipath"] }
   ],
 
   /* ---------------- PROJELER ---------------- */
@@ -432,24 +432,6 @@ window.PORTFOLIO = {
       result: null,
       tech: ["C#", "Visual Studio", "SQL", "OOP"],
       links: { demo: "", code: "" }
-    },
-    {
-      slug: "akilli-ev-analizi",
-      title: { tr: "Akıllı Ev Otomasyon Sistemi", en: "Smart Home Automation System" },
-      subtitle: { tr: "Gereksinim analizi ve sistem tasarımı", en: "Requirements analysis & system design" },
-      categories: ["analysis"],
-      year: "2025",
-      featured: false,
-      badge: null,
-      visual: "data",
-      image: "",
-      summary: { tr: "Kullanıcı ihtiyaçlarına göre verimlilik ve güvenliği artırmaya yönelik akıllı ev otomasyon senaryolarının analizi ve tasarımı.", en: "Analysis and design of smart-home automation scenarios that improve efficiency and safety based on user needs." },
-      role: null, team: null, context: null,
-      contribution: { tr: "Sistem mimarisini modelledim; projenin teknik dokümantasyonunu ve kullanılabilirlik analizlerini hazırladım.", en: "I modelled the system architecture and prepared the technical documentation and usability analyses." },
-      highlights: [],
-      result: null,
-      tech: [{ tr: "Gereksinim analizi", en: "Requirements analysis" }, { tr: "Teknik dokümantasyon", en: "Technical documentation" }, { tr: "Sistem modelleme", en: "System modelling" }],
-      links: { demo: "", code: "" }
     }
   ],
 
@@ -465,7 +447,8 @@ window.PORTFOLIO = {
     { kind: "event", date: { tr: "12 Mart 2026", en: "12 Mar 2026" }, icon: "users", title: { tr: "Yazılım Dünyasında Değişen Roller ve Teknolojide Kadın", en: "Changing Roles in Software and Women in Tech" }, text: { tr: "ACM Gedik ve Yazılım Mühendisliği bölümünün düzenlediği, sektördeki güncel gelişmeler ve teknolojide kadının yeri üzerine seminer.", en: "Seminar by ACM Gedik and the Software Engineering department on industry trends and women's place in tech." }, result: null, cert: "acm-teknolojide-kadin" },
     { kind: "event", date: { tr: "28 Şubat 2026", en: "28 Feb 2026" }, icon: "mic", title: { tr: "ACM Tech & Career Talks #1", en: "ACM Tech & Career Talks #1" }, text: { tr: "Teknoloji ve kariyer söyleşisine aktif katılım.", en: "Active participation in a technology and career talk." }, result: null, cert: "acm-career-talks" },
     { kind: "volunteer", date: { tr: "12 Aralık 2025", en: "12 Dec 2025" }, icon: "sprout", title: { tr: "ACM Gedik ile Fidan Dikme Etkinliği", en: "Tree Planting with ACM Gedik" }, text: { tr: "Çevre bilinci ve sürdürülebilir gelecek için gönüllü katılım.", en: "Volunteered for environmental awareness and a sustainable future." }, result: null, cert: "acm-fidan" },
-    { kind: "event", date: { tr: "27 Kasım 2025", en: "27 Nov 2025" }, icon: "plane", title: { tr: "TUSAŞ Teknik Gezisi", en: "Turkish Aerospace (TUSAŞ) Technical Visit" }, text: { tr: "Havacılık ve savunma sanayisinde mühendislik süreçlerini yerinde inceleme fırsatı.", en: "An on-site look at engineering processes in the aerospace and defence industry." }, result: null, cert: "acm-tusas" }
+    { kind: "event", date: { tr: "27 Kasım 2025", en: "27 Nov 2025" }, icon: "plane", title: { tr: "TUSAŞ Teknik Gezisi", en: "Turkish Aerospace (TUSAŞ) Technical Visit" }, text: { tr: "Havacılık ve savunma sanayisinde mühendislik süreçlerini yerinde inceleme fırsatı.", en: "An on-site look at engineering processes in the aerospace and defence industry." }, result: null, cert: "acm-tusas" },
+    { kind: "talk", date: "2025", icon: "presentation", title: { tr: "IoT Temelleri Ders Sunumu", en: "IoT Fundamentals Class Presentation" }, text: { tr: "Bir dersimde nesnelerin internetinin (IoT) temellerini akıllı ev örneği üzerinden sunum olarak anlattım.", en: "In one of my classes, I presented the fundamentals of the Internet of Things (IoT) through a smart-home example." }, result: null }
   ],
 
   /* ---------------- SERTİFİKALAR ---------------- */
