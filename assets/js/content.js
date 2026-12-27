@@ -117,13 +117,13 @@ window.PORTFOLIO = {
 
   /* ---------------- YETENEKLER ---------------- */
   skills: [
-    { title: { tr: "⌘ Web & backend", en: "⌘ Web & backend" }, text: { tr: "Sunucu tarafı uygulamalar, paneller ve API'ler.", en: "Server-side apps, dashboards and APIs." }, tags: ["PHP", "Laravel", "Blade", "FastAPI", "AdminLTE", { tr: "MVC mimarisi", en: "MVC architecture" }] },
-    { title: { tr: "◈ Arayüz", en: "◈ Frontend" }, text: { tr: "Modern ve klasik web arayüzü teknolojileri.", en: "Modern and classic web UI technologies." }, tags: ["TypeScript", "React", "Next.js", "Vue.js", "jQuery", "HTML", "CSS", "Bootstrap"] },
-    { title: { tr: "✦ Yapay zekâ & veri", en: "✦ AI & data" }, text: { tr: "Metinden bilgi çıkarma, belgeye dayalı soru-cevap ve sıfırdan yapay sinir ağları.", en: "Information extraction, document-grounded Q&A and neural networks built from scratch." }, tags: [{ tr: "Python", en: "Python" }, { tr: "Doğal Dil İşleme (NLP)", en: "Natural Language Processing" }, "RAG", { tr: "Yapay sinir ağları (MLP)", en: "Neural networks (MLP)" }, "NumPy", "pandas", "Matplotlib", "Streamlit"] },
-    { title: { tr: "▢ Mobil", en: "▢ Mobile" }, text: { tr: "Flutter ile çevrimdışı da çalışan mobil uygulamalar.", en: "Flutter apps that also work offline." }, tags: ["Flutter", "Dart", "Firebase Cloud Firestore", "shared_preferences", "flutter_tts", "speech_to_text"] },
-    { title: { tr: "▣ Masaüstü & diller", en: "▣ Desktop & languages" }, text: { tr: "Nesne yönelimli tasarım ve sistem odaklı programlama.", en: "Object-oriented design and systems-oriented programming." }, tags: ["C# (.NET)", "Windows Forms", "C", { tr: "C++ (akademik)", en: "C++ (academic)" }, { tr: "Python (algoritma)", en: "Python (algorithms)" }] },
-    { title: { tr: "⛁ Veritabanı & araçlar", en: "⛁ Databases & tooling" }, text: { tr: "Veri katmanı, sürüm kontrolü ve yayına alma.", en: "Data layer, version control and deployment." }, tags: ["SQL Server (T-SQL)", "MySQL", "PostgreSQL", "SQLite", { tr: "İlişkisel tasarım (3NF)", en: "Relational design (3NF)" }, "Git / GitHub", "Docker", "Vercel"] },
-    { title: { tr: "✳ Çalışma biçimi", en: "✳ How I work" }, text: { tr: "Teknik becerilerimi tamamlayan yönlerim.", en: "Strengths that complement my technical skills." }, tags: [{ tr: "Problem çözme", en: "Problem solving" }, { tr: "Analitik düşünme", en: "Analytical thinking" }, { tr: "Takım çalışması", en: "Teamwork" }, { tr: "Zaman yönetimi", en: "Time management" }, { tr: "Gereksinim analizi", en: "Requirements analysis" }] }
+    { title: { tr: "⌘ Web & backend", en: "⌘ Web & backend" }, text: { tr: "Sunucu tarafı uygulamalar, paneller ve API'ler.", en: "Server-side apps, dashboards and APIs." }, tags: ["PHP", "Laravel", "Blade", "Flask", "FastAPI", "AdminLTE", { tr: "MVC mimarisi", en: "MVC architecture" }], projects: ["my-admin", "solea-ai", "anatolia-ai", "sinav-cizelgeleyici"] },
+    { title: { tr: "◈ Arayüz", en: "◈ Frontend" }, text: { tr: "Modern ve klasik web arayüzü teknolojileri.", en: "Modern and classic web UI technologies." }, tags: ["TypeScript", "React", "Next.js", "Vue.js", "jQuery", "HTML", "CSS", "Bootstrap"], projects: ["solea-ai", "anatolia-ai", "sinav-cizelgeleyici", "my-admin"] },
+    { title: { tr: "✦ Yapay zekâ & veri", en: "✦ AI & data" }, text: { tr: "Metinden bilgi çıkarma, belgeye dayalı soru-cevap ve sıfırdan yapay sinir ağları.", en: "Information extraction, document-grounded Q&A and neural networks built from scratch." }, tags: [{ tr: "Python", en: "Python" }, { tr: "Doğal Dil İşleme (NLP)", en: "Natural Language Processing" }, "RAG", { tr: "Yapay sinir ağları (MLP)", en: "Neural networks (MLP)" }, "NumPy", "pandas", "Matplotlib", "Streamlit"], projects: ["kardiyo-mlp", "anatolia-ai", "mevzuat-asistani"] },
+    { title: { tr: "▢ Mobil", en: "▢ Mobile" }, text: { tr: "Flutter ile çevrimdışı da çalışan mobil uygulamalar.", en: "Flutter apps that also work offline." }, tags: ["Flutter", "Dart", "Firebase Cloud Firestore", "shared_preferences", "flutter_tts", "speech_to_text"], projects: ["kardiyo-mlp", "unipath"] },
+    { title: { tr: "▣ Masaüstü & diller", en: "▣ Desktop & languages" }, text: { tr: "Nesne yönelimli tasarım ve sistem odaklı programlama.", en: "Object-oriented design and systems-oriented programming." }, tags: ["C# (.NET)", "Windows Forms", "C", { tr: "C++ (akademik)", en: "C++ (academic)" }, { tr: "Python (algoritma)", en: "Python (algorithms)" }], projects: ["ogrenci-yonetim-sistemi", "masaustu-prototipleri", "sinav-cizelgeleyici"] },
+    { title: { tr: "⛁ Veritabanı & araçlar", en: "⛁ Databases & tooling" }, text: { tr: "Veri katmanı, sürüm kontrolü ve yayına alma.", en: "Data layer, version control and deployment." }, tags: ["SQL Server (T-SQL)", "MySQL", "PostgreSQL", "SQLite", { tr: "İlişkisel tasarım (3NF)", en: "Relational design (3NF)" }, "Git / GitHub", "Docker", "Vercel"], projects: ["solea-ai", "ogrenci-yonetim-sistemi", "my-admin", "anatolia-ai", "sinav-cizelgeleyici", "ai-platform-dagitimi", "mevzuat-asistani"] },
+    { title: { tr: "✳ Çalışma biçimi", en: "✳ How I work" }, text: { tr: "Teknik becerilerimi tamamlayan yönlerim.", en: "Strengths that complement my technical skills." }, tags: [{ tr: "Problem çözme", en: "Problem solving" }, { tr: "Analitik düşünme", en: "Analytical thinking" }, { tr: "Takım çalışması", en: "Teamwork" }, { tr: "Zaman yönetimi", en: "Time management" }, { tr: "Gereksinim analizi", en: "Requirements analysis" }], projects: ["akilli-ev-analizi", "anatolia-ai", "unipath"] }
   ],
 
   /* ---------------- PROJELER ---------------- */
@@ -164,7 +164,16 @@ window.PORTFOLIO = {
       ],
       result: { tr: "5 katlı çapraz doğrulamada ortalama %83,48 (±3,52) doğruluk.", en: "Mean accuracy of 83.48% (±3.52) in 5-fold cross-validation." },
       tech: ["Python", "NumPy", "pandas", "Matplotlib", { tr: "Yapay sinir ağları (MLP)", en: "Neural networks (MLP)" }, "Flutter", "Dart"],
-      links: { demo: "", code: "https://github.com/gunesdg/kardiyo-mlp" }
+      challenges: [
+        { problem: { tr: "İlk eğitimde (λ = 1,0, 1500 tur) model eğitim verisini ezberledi; test kaybı 0,727'ye çıktı ve test doğruluğu %78,33'te kaldı.", en: "In the first run (λ = 1.0, 1,500 epochs) the model memorised the training data; test loss rose to 0.727 and test accuracy stayed at 78.33%." }, solution: { tr: "L2 düzenlileştirme katsayısını {0; 0,5; 1; 2; 5; 10} arasında taradık, en düşük kaybı veren λ = 5,0'ı seçtik ve en iyi ağırlıkları 351. epoch'ta geri yükleyen erken durdurma ekledik. 5 katlı çapraz doğrulamada doğruluk %83,48'e çıktı.", en: "We searched the L2 coefficient over {0; 0.5; 1; 2; 5; 10}, chose λ = 5.0 for the lowest loss, and added early stopping that restores the best weights at epoch 351. Accuracy in 5-fold cross-validation rose to 83.48%." } },
+        { problem: { tr: "Eski uygulama %67,57 olasılığı \"düşük risk\" diye gösteriyordu; oysa sonuç yalnızca seçili eşiğin altında kalmıştı.", en: "The old app labelled a 67.57% probability as \"low risk\", although it had only fallen below the selected threshold." }, solution: { tr: "Varsayılan eşiği en yüksek F1 skorunu veren τ = 0,5 yaptık; sonucu \"Eşik altı / üstü (Sınıf 0 / 1)\" diye gösterdik ve her eşikte kaçırılan hasta ile yanlış alarm sayısını Model Lab'a ekledik.", en: "We set the default threshold to τ = 0.5, which gives the best F1 score, showed the result as \"below / above threshold (class 0 / 1)\", and added missed patients and false alarms for each threshold to Model Lab." } },
+        { problem: { tr: "Yeni uygulamayı yazarken modelin kaynak kodu elimizde değildi; ağırlıklar yalnızca eski APK'nın içinde duruyordu.", en: "When writing the new app we didn't have the model's source code; the weights only existed inside the old APK." }, solution: { tr: "Ağırlıkları ve standardizasyon değerlerini APK'dan çıkarıp uygulamaya gömdüm; iki test hastasında eski sürümle aynı sonucu (%67,57 ve %97,15) verdiğini otomatik testlerle doğruladım.", en: "I extracted the weights and standardisation values from the APK and embedded them in the app, then verified with automated tests that two test patients give the same results as the old version (67.57% and 97.15%)." } }
+      ],
+      gallery: [
+        { src: "assets/img/projects/kardiyo-ilk-egitim.jpg", caption: { tr: "İlk eğitim: 200. turdan sonra test kaybı yükseliyor", en: "First run: test loss climbs after epoch 200" } },
+        { src: "assets/img/projects/kardiyo-erken-durdurma.jpg", caption: { tr: "Final model: λ = 5,0 ve 351. epoch'ta erken durdurma", en: "Final model: λ = 5.0 and early stopping at epoch 351" } }
+      ],
+      links: { demo: "", release: "https://github.com/gunesdg/kardiyo-mlp/releases", code: "https://github.com/gunesdg/kardiyo-mlp" }
     },
     {
       slug: "solea-ai",
@@ -175,7 +184,7 @@ window.PORTFOLIO = {
       featured: true,
       badge: { tr: "Veritabanı · Bireysel proje", en: "Database · Solo project" },
       visual: "data",
-      image: "",
+      image: "assets/img/projects/solea-genel-bakis.jpg",
       summary: { tr: "Kurgusal bir yapay zekâ uygulamasının kullanıcılarını, paketlerini, aboneliklerini, ödemelerini ve destek taleplerini yöneten veritabanı ve yönetim paneli. Veri SQL Server'da duruyor; panel gelir, iptal ve kullanım analizlerini doğrudan veritabanından hesaplıyor.", en: "A database and admin panel that manages the users, plans, subscriptions, payments and support tickets of a fictional AI app. The data lives in SQL Server, and the panel computes revenue, churn and usage analytics straight from the database." },
       role: { tr: "Veritabanı tasarımı, backend ve arayüz", en: "Database design, backend & frontend" },
       team: { tr: "Bireysel", en: "Solo" },
@@ -190,6 +199,17 @@ window.PORTFOLIO = {
       ],
       result: null,
       tech: ["SQL Server (T-SQL)", "Python", "Flask", "pyodbc", "React", "TypeScript", "Vite", "Tailwind CSS"],
+      challenges: [
+        { problem: { tr: "Üretilen veride hatalı, eksik ve tekrarlanan kayıtlar vardı; bunlar doğrudan yüklenirse raporlar yanlış çıkacaktı.", en: "The generated data contained faulty, missing and duplicate records; loading them as-is would have skewed the reports." }, solution: { tr: "Yükleme betiğine temizleme kuralları yazdım: 138 kayıt (40 kullanıcı, 23 ödeme, 75 kullanım kaydı) reddedildi, 65 alan düzeltildi ve her aktarım nedenleriyle birlikte loglanıp raporlandı.", en: "I wrote cleaning rules into the load script: 138 records (40 users, 23 payments, 75 usage logs) were rejected, 65 fields were corrected, and every import was logged and reported with reasons." } },
+        { problem: { tr: "Aynı sorgular hem uygulamanın SQL panelinde, hem teslim edilen SQL dosyasında, hem de raporda yer alıyordu; elle kopyalamak tutarsızlığa yol açacaktı.", en: "The same queries appeared in the app's SQL panel, the submitted SQL file and the report; copying them by hand would have caused drift." }, solution: { tr: "Tüm sorguları tek bir katalog dosyasında (sorgular.py) topladım; panel, TumKodlar.sql ve rapor tablosu bu dosyadan üretiliyor. Kullanıcı girdileri SQL'e eklenmiyor, parametre olarak gönderiliyor.", en: "I gathered every query in a single catalog file (sorgular.py); the panel, TumKodlar.sql and the report table are all generated from it. User input is never spliced into SQL; it is sent as parameters." } },
+        { problem: { tr: "Kurallara aykırı bir kayıt girildiğinde kullanıcı SQL Server'ın anlaşılmaz hata metnini görüyordu.", en: "When a record broke a rule, the user saw SQL Server's cryptic error text." }, solution: { tr: "Kuralları veritabanında kısıtlarla korudum (UNIQUE, CHECK, FK) ve her kısıt adını Türkçe, ne yapılacağını söyleyen bir mesaja bağladım; örneğin kayıtlı e-postayla ikinci kullanıcı açılamıyor.", en: "I enforced the rules in the database with constraints (UNIQUE, CHECK, FK) and mapped each constraint name to a clear Turkish message that says what to do; for example, a second user can't be created with an existing e-mail." } }
+      ],
+      gallery: [
+        { src: "assets/img/projects/solea-genel-bakis.jpg", caption: { tr: "Genel bakış: KPI'lar ve paket yörüngeleri", en: "Overview: KPIs and plan orbits" } },
+        { src: "assets/img/projects/solea-gelir-grafikleri.jpg", caption: { tr: "Gelir ve abonelik grafikleri", en: "Revenue and subscription charts" } },
+        { src: "assets/img/projects/solea-kullanici-detay.jpg", caption: { tr: "Kullanıcı detay ekranı", en: "User detail screen" } },
+        { src: "assets/img/projects/solea-er-diyagrami.jpg", caption: { tr: "ER diyagramı: 18 tablo", en: "ER diagram: 18 tables" } }
+      ],
       links: { demo: "", code: "https://github.com/gunesdg/solea-ai" }
     },
     {
@@ -218,6 +238,12 @@ window.PORTFOLIO = {
       ],
       result: null,
       tech: ["Flutter", "Dart", "Firebase Cloud Firestore", "shared_preferences", "flutter_tts", "speech_to_text", "Material 3", "Dijkstra", "A*"],
+      challenges: [
+        { problem: { tr: "Kat planları yalnızca ölçeksiz görsellerdi; bir resim üzerinde oda vurgulamak ya da rota çizmek mümkün değildi.", en: "The floor plans were only unscaled images; you can't highlight a room or draw a route on a picture." }, solution: { tr: "Ekip olarak 3 bloğun 29 katını veriye çevirdik: her oda normalize koordinatlarla tanımlandı ve Flutter'ın CustomPainter'ıyla kodla çizildi. Böylece arama sonucu doğrudan haritadaki odaya bağlanıyor ve rota planın üstüne çiziliyor.", en: "As a team we turned the 29 floors of 3 blocks into data: each room is defined with normalised coordinates and drawn in code with Flutter's CustomPainter, so a search result links straight to the room on the map and the route is drawn over the plan." } },
+        { problem: { tr: "Bina içinde GPS güvenilir çalışmıyor; kullanıcının nerede olduğunu otomatik bilemiyorduk.", en: "GPS isn't reliable indoors, so we couldn't know automatically where the user was." }, solution: { tr: "Başlangıç noktasını kullanıcının seçtiği \"Rota Planla\" ekranını ve \"Şu an neredeyim?\" düğmesini ekledik; kaybolan kullanıcı yerini seçince rota oradan yeniden hesaplanıyor.", en: "We added a \"Plan Route\" screen where the user picks the start, plus a \"Where am I now?\" button; when a lost user picks their spot, the route is recalculated from there." } },
+        { problem: { tr: "Kampüsteki yol ile bina içindeki koridorlar ayrı yapılardı; tek bir rota vermek gerekiyordu.", en: "Campus paths and indoor corridors were separate structures, yet users needed one route." }, solution: { tr: "Bina içinde A*, kampüs yolunda Dijkstra kullanıp üç parçayı (çıkılan bina, kampüs, varılan bina) tek rotada birleştirdik; asansör tercihi ve sağ/sol dönüş tarifi de bu rotadan üretiliyor.", en: "We used A* indoors and Dijkstra on campus paths and stitched the three legs (start building, campus, destination building) into one route; elevator preference and left/right turn directions are generated from it." } },
+        { problem: { tr: "İnternet olmadığında uygulamanın boş kalmaması gerekiyordu.", en: "The app couldn't go blank without an internet connection." }, solution: { tr: "Veriyi üç katmandan okuduk: önce Cloud Firestore, yoksa son okunan önbellek, o da yoksa uygulamanın içindeki JSON yedeği.", en: "We read data in three layers: Cloud Firestore first, then the last cached copy, then a JSON backup bundled in the app." } }
+      ],
       links: { demo: "", code: "" }
     },
     {
@@ -229,7 +255,7 @@ window.PORTFOLIO = {
       featured: true,
       badge: { tr: "TEKNOFEST 5. ✦", en: "TEKNOFEST 5th ✦" },
       visual: "data",
-      image: "",
+      image: "assets/img/projects/anatolia-karsilastirma.jpg",
       summary: { tr: "Katılım bankalarının kampanya ve ürün metinlerinden finansal bilgileri çıkaran, bankaları karşılaştıran ve sonuçları dashboard ile chatbot üzerinden sunan yapay zekâ platformu.", en: "An AI platform that extracts financial details from participation banks' campaign and product texts, compares banks and presents results via a dashboard and chatbot." },
       role: { tr: "Geliştirici", en: "Developer" },
       team: { tr: "4 kişilik ekip", en: "Team of 4" },
@@ -242,6 +268,15 @@ window.PORTFOLIO = {
       ],
       result: { tr: "TEKNOFEST 2026 Yapay Zekâ Dil Ajanları Yarışması, 2. Senaryo (Katılım Bankacılığı) kategorisinde 5. sıra.", en: "5th place in TEKNOFEST 2026 AI Language Agents Competition, Scenario 2 (Participation Banking)." },
       tech: ["Python", "NLP", "RAG", "FastAPI", "Next.js", "React", "TypeScript", "PostgreSQL", "SQLite", "Docker"],
+      challenges: [
+        { problem: { tr: "Python'un küçük harf dönüşümü Türkçe İ/I harflerini yanlış çeviriyordu; \"ÜCRETSİZ\" yazan bir belge \"masraf var\" diye sınıflanabiliyordu.", en: "Python's lower-casing mishandles Turkish İ/I, so a document saying \"ÜCRETSİZ\" (free of charge) could be classed as \"has fees\"." }, solution: { tr: "Ekip olarak bütün eşleştirmeleri Türkçeye uygun tek bir normalleştirme fonksiyonundan geçirdik; aynı hata projede üç ayrı yerde düzeltildi.", en: "As a team we routed every match through one Turkish-aware normalisation function; the same bug was fixed in three places." } },
+        { problem: { tr: "\"1.500,00 TL\" gibi Türkçe sayılar 1,0 TL olarak okunuyor, bankalar arası karşılaştırma bozuluyordu.", en: "Turkish-formatted numbers such as \"1.500,00 TL\" were read as 1.0 TL, breaking the bank comparison." }, solution: { tr: "Türkçe binlik ve ondalık ayırıcıyı tanıyan bir sayı ayrıştırıcı yazıldı; ekran görüntüsünde 1.500 TL artık doğru okunuyor.", en: "A number parser that understands Turkish thousands and decimal separators was written; 1,500 TL is now read correctly." } },
+        { problem: { tr: "Chatbot banka adını filtrelemediği için bir bankanın sorusunu başka bir bankanın oranıyla cevaplayabiliyordu.", en: "Because the chatbot didn't filter by bank name, it could answer a question about one bank with another bank's rate." }, solution: { tr: "Sorudaki banka adını algılayan bir adım ve kanıt eşiği eklendi; cevap yalnızca o bankanın belgelerinden üretiliyor.", en: "A step that detects the bank named in the question, plus an evidence threshold, was added; answers now come only from that bank's documents." } }
+      ],
+      gallery: [
+        { src: "assets/img/projects/anatolia-karsilastirma.jpg", caption: { tr: "Karşılaştırma paneli: bankalar, değerler ve kaynakları", en: "Comparison panel: banks, values and their sources" } },
+        { src: "assets/img/projects/anatolia-kaynak-vurgulama.jpg", caption: { tr: "Jüri denetim paneli: her değerin kaynak metni", en: "Jury audit panel: the source text behind each value" } }
+      ],
       links: { demo: "", code: "https://github.com/mehmetefeaytas/anatoliaAI" }
     },
     {
@@ -290,6 +325,10 @@ window.PORTFOLIO = {
       ],
       result: null,
       tech: ["Python (Flask)", "SQLite", "D3.js", "HTML5 / CSS3"],
+      challenges: [
+        { problem: { tr: "Aynı öğrencisi ya da hocası olan dersler aynı saate düşmemeliydi; basit sıralamayla renklendirme gereğinden fazla zaman dilimi kullanabiliyordu.", en: "Courses sharing students or a lecturer couldn't fall in the same slot, and naive greedy colouring could use more time slots than needed." }, solution: { tr: "Dersleri düğüm, çakışmaları kenar olarak modelledim; Greedy ile DSATUR'u karşılaştırdım ve en kısıtlı dersi önce yerleştiren DSATUR'u kullandım.", en: "I modelled courses as vertices and conflicts as edges, compared Greedy with DSATUR, and used DSATUR, which places the most constrained course first." } },
+        { problem: { tr: "Zaman dilimi bulunsa bile dersliklerin kapasitesi her derse yetmiyordu.", en: "Even with a time slot found, room capacity didn't fit every course." }, solution: { tr: "Her zaman diliminde ders–derslik atamasını kapasite kısıtlı bipartite matching ile yaptım.", en: "Within each slot I assigned courses to rooms with capacity-constrained bipartite matching." } }
+      ],
       links: { demo: "", code: "https://github.com/gunesdg/GraphColoring-ExamScheduler" }
     },
     {
