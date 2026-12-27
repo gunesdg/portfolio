@@ -150,7 +150,7 @@ window.PORTFOLIO = {
       featured: true,
       badge: { tr: "Kütüphanesiz MLP", en: "No-library MLP" },
       visual: "data",
-      image: "",
+      image: "assets/img/projects/kardiyo-kapak.jpg",
       summary: { tr: "Hazır derin öğrenme kütüphanesi kullanmadan, ileri ve geri yayılımı zincir kuralıyla türetip NumPy ile kodladığımız 13-8-1 yapılı çok katmanlı algılayıcı. Kişi 13 klinik bulgusunu girip kalp-damar hastalığı olasılığını görebiliyor; bu bir teşhis değil, bilgi amaçlı bir risk tahmini.", en: "A 13-8-1 multilayer perceptron whose forward and backward passes we derived with the chain rule and coded in NumPy, without any deep-learning library. A user enters 13 clinical findings and sees the probability of cardiovascular disease; it is an informational risk estimate, not a diagnosis." },
       role: { tr: "Mobil uygulama (v2.0) ve sunumda veri hazırlığı–model tasarımı", en: "Mobile app (v2.0); presented data preparation & model design" },
       team: { tr: "4 kişilik ekip", en: "Team of 4" },
