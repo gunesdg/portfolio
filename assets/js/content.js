@@ -32,8 +32,8 @@ window.PORTFOLIO = {
         en: "Hi! I'm Ecegüneş Dağ, a third-year software engineering student at Istanbul Gedik University. I focus on constant self-improvement, adapt quickly to new technologies and care about turning what I learn into real projects."
       },
       {
-        tr: "Laravel öğrenirken geliştirdiğim görev takip panelinden, TEKNOFEST 2026'da 5. olan yapay zekâ destekli bankacılık analiz platformu Anatolia AI'da yer almaya kadar farklı ölçeklerde ürünler üzerinde çalıştım. ACM ve HSD Gedik topluluklarındaki liderlik rollerimle organizasyon becerilerimi teknik yetkinliklerimle harmanlıyorum.",
-        en: "I've worked on products of different scales — from a task-tracking panel I built while learning Laravel to contributing to Anatolia AI, an AI-powered banking analysis platform that placed 5th at TEKNOFEST 2026. Through leadership roles in the ACM and HSD Gedik communities, I combine organizational skills with technical ones."
+        tr: "Laravel öğrenirken geliştirdiğim görev takip panelinden, TEKNOFEST 2026'da 5. olan yapay zekâ destekli bankacılık analiz platformu Anatolia AI'da yer almaya kadar farklı ölçeklerde ürünler üzerinde çalıştım. ACM Gedik'teki başkan yardımcılığım ve daha önce HSD Gedik'te üstlendiğim ekip liderliğiyle organizasyon becerilerimi teknik yetkinliklerimle harmanlıyorum.",
+        en: "I've worked on products of different scales — from a task-tracking panel I built while learning Laravel to contributing to Anatolia AI, an AI-powered banking analysis platform that placed 5th at TEKNOFEST 2026. As Vice President of ACM Gedik, and through my earlier team lead role at HSD Gedik, I combine organizational skills with technical ones."
       }
     ],
     focus: { tr: "Yapay zekâ destekli web uygulamaları (NLP, RAG) ve full-stack geliştirme", en: "AI-powered web applications (NLP, RAG) and full-stack development" },
