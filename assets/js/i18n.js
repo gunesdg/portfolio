@@ -7,7 +7,6 @@ window.UI = {
   nav_projects: { tr: "Projeler", en: "Projects" },
   nav_achievements: { tr: "Başarılar", en: "Achievements" },
   nav_certs: { tr: "Sertifikalar", en: "Certificates" },
-  nav_blog: { tr: "Blog", en: "Blog" },
   nav_cta: { tr: "İletişime geç", en: "Get in touch" },
   menu_open: { tr: "Menüyü aç", en: "Open menu" },
   menu_close: { tr: "Menüyü kapat", en: "Close menu" },
@@ -21,7 +20,6 @@ window.UI = {
   stat_projects: { tr: "Proje", en: "Projects" },
   stat_certs: { tr: "Sertifika", en: "Certificates" },
   stat_achievements: { tr: "Başarı", en: "Achievements" },
-  stat_posts: { tr: "Yazı", en: "Posts" },
   ticker: { tr: ["YAZILIM MÜHENDİSLİĞİ", "TASARLA · GELİŞTİR · İYİLEŞTİR", "TEKNOFEST 2026 · 5.", "LARAVEL · NEXT.JS · PYTHON"], en: ["SOFTWARE ENGINEERING", "DESIGN · BUILD · IMPROVE", "TEKNOFEST 2026 · 5TH", "LARAVEL · NEXT.JS · PYTHON"] },
 
   about_kicker: { tr: "01 / PROFİL", en: "01 / PROFILE" },
@@ -82,6 +80,9 @@ window.UI = {
   pp_not_found: { tr: "Bu proje bulunamadı.", en: "This project could not be found." },
   see_project: { tr: "İlgili proje", en: "Related project" },
   no_projects: { tr: "Bu kategoride henüz proje yok.", en: "No projects in this category yet." },
+  show_all: { tr: "Tümünü göster", en: "Show all" },
+  show_less: { tr: "Daha az göster", en: "Show less" },
+  cover_alt: { tr: "proje kapak görseli", en: "project cover image" },
 
   ach_kicker: { tr: "05 / SAHNEDE", en: "05 / ON STAGE" },
   ach_title: { tr: "Başarılar & etkinlikler.", en: "Achievements & events." },
@@ -110,15 +111,6 @@ window.UI = {
   close: { tr: "Kapat", en: "Close" },
   cert_alt: { tr: "sertifika görseli", en: "certificate image" },
   cv_error: { tr: "CV indirilemedi, lütfen tekrar dene.", en: "Couldn't download the CV, please try again." },
-
-  blog_kicker: { tr: "07 / NOT DEFTERİ", en: "07 / NOTEBOOK" },
-  blog_title: { tr: "Yazılar.", en: "Writing." },
-  blog_note: { tr: "Öğrendiklerimi, proje notlarımı ve teknik denemelerimi paylaşıyorum.", en: "Notes on what I learn, my projects and technical experiments." },
-  read_more: { tr: "Yazıyı oku", en: "Read post" },
-  min_read: { tr: "dk okuma", en: "min read" },
-  no_posts: { tr: "İlk yazı yolda ✦", en: "First post on its way ✦" },
-  back: { tr: "Yazılara dön", en: "Back to posts" },
-  not_found: { tr: "Bu yazı bulunamadı.", en: "This post could not be found." },
 
   contact_kicker: { tr: "07 / BAĞLANTI KURALIM", en: "07 / LET'S CONNECT" },
   contact_title: { tr: "Birlikte ne inşa edebiliriz?", en: "What could we build together?" },

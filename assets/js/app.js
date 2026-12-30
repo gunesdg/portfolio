@@ -26,13 +26,6 @@
   const icon = name => `<i data-lucide="${esc(name)}"></i>`;
   const safeUrl = url => /^(https?:|mailto:|tel:|assets\/|\.\/|#)/i.test(url || "") ? url : "";
   const tags = list => (list && list.length) ? `<div class="tag-row">${list.map(x => `<span class="tag">${tx(x)}</span>`).join("")}</div>` : "";
-  const fmtDate = s => {
-    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || "");
-    if (!m) return tx(s);
-    const d = new Date(+m[1], +m[2] - 1, +m[3]);
-    return esc(new Intl.DateTimeFormat(lang === "tr" ? "tr-TR" : "en-US", { day: "numeric", month: "long", year: "numeric" }).format(d));
-  };
-  const readTime = html => Math.max(1, Math.round(String(html).replace(/<[^>]+>/g, " ").trim().split(/\s+/).length / 200));
   const markText = () => D.person.mark || t(D.person.name).split(/\s+/).map(w => w[0]).join("");
   const pad = n => String(n).padStart(2, "0");
 
@@ -55,7 +48,7 @@
   /* ---------- Hero ---------- */
   function renderHero() {
     const P = D.person;
-    ["mark", "mark2", "mark3"].forEach(k => { bind(k).textContent = markText(); });
+    ["mark", "mark2"].forEach(k => { bind(k).textContent = markText(); });
     bind("brand").textContent = t(P.name);
     $(".brand").setAttribute("aria-label", `${t(P.name)} — ${lang === "tr" ? "ana sayfa" : "home"}`);
     bind("greeting").innerHTML = `${esc(u("greeting"))} ${mark(esc(upper(t(P.name))))}`;
@@ -70,8 +63,7 @@
     const stats = [
       [D.projects.length, "stat_projects"],
       [D.certificates.length, "stat_certs"],
-      [D.achievements.length, "stat_achievements"],
-      [D.posts.length, "stat_posts"]
+      [D.achievements.length, "stat_achievements"]
     ].filter(([n]) => n > 0);
     bind("stats").innerHTML = stats.map(([n, k]) => `<div class="stat"><b>${n}</b><span>${esc(u(k))}</span></div>`).join("");
 
@@ -158,6 +150,8 @@
       ${code ? `<a class="link-btn code" href="${esc(code)}" target="_blank" rel="noopener">${icon("github")} ${esc(u("code"))}</a>` : ""}
     </div>`;
   };
+  // Görsellerin alternatif metni: content.js'teki imageAlt, yoksa proje adından üretilir.
+  const coverAlt = p => t(p.imageAlt) || `${t(p.title)} — ${u("cover_alt")}`;
   const catNames = p => (p.categories || []).filter(k => D.categories[k]).map(k => t(D.categories[k])).join(" · ");
 
   function projectCard(p, i) {
@@ -167,7 +161,7 @@
     return `
       <article class="project-card${p.featured ? " featured" : ""}">
         <div class="project-preview preview-${visual}">
-          ${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : mocks[visual]}
+          ${img ? `<img src="${esc(img)}" alt="${esc(coverAlt(p))}" loading="lazy">` : mocks[visual]}
           ${badge ? `<span class="featured-badge">${p.featured ? icon("star") : ""} ${esc(badge)}</span>` : ""}
         </div>
         <div class="project-content">
@@ -179,6 +173,16 @@
           <span class="view-link" aria-hidden="true">${esc(u("view_project"))} ${icon("arrow-right")}</span>
         </div>
       </article>`;
+  }
+
+  /* ---------- "Tümünü göster" ----------
+     İlk bakışta projelerden ve sertifikalardan yalnızca ilk LIMIT kadarı görünür. */
+  const LIMIT = { projects: 6, certs: 6 };
+  const expanded = { projects: false, certs: false };
+  function moreButton(kind, total, controls) {
+    if (total <= LIMIT[kind]) return "";
+    const open = expanded[kind];
+    return `<button type="button" class="button secondary more-toggle" data-more="${kind}" aria-expanded="${open}" aria-controls="${controls}">${open ? `${esc(u("show_less"))} ${icon("chevron-up")}` : `${esc(u("show_all"))} (${total}) ${icon("chevron-down")}`}</button>`;
   }
 
   /* ---------- Projeler (liste) ---------- */
@@ -195,7 +199,9 @@
       .map((p, i) => ({ p, i }))
       .filter(({ p }) => filter === "all" || (p.categories || []).includes(filter))
       .sort((a, b) => (b.p.featured ? 1 : 0) - (a.p.featured ? 1 : 0) || a.i - b.i);
-    bind("projects").innerHTML = list.length ? list.map(({ p, i }) => projectCard(p, i)).join("") : `<div class="empty-card">${esc(u("no_projects"))}</div>`;
+    const shown = expanded.projects ? list : list.slice(0, LIMIT.projects);
+    bind("projects").innerHTML = list.length ? shown.map(({ p, i }) => projectCard(p, i)).join("") : `<div class="empty-card">${esc(u("no_projects"))}</div>`;
+    bind("projects-more").innerHTML = moreButton("projects", list.length, "projects-grid");
   }
 
   /* ---------- Proje detay sayfası ---------- */
@@ -254,7 +260,7 @@
             </div>` : ""}
           </div>
           <div class="pp-art ${visual}">
-            ${img ? `<img src="${esc(img)}" alt="${esc(t(p.title))}">` : mocks[visual]}
+            ${img ? `<img src="${esc(img)}" alt="${esc(coverAlt(p))}">` : mocks[visual]}
             ${t(p.badge) ? `<div class="art-sticker sticker-top">${esc(t(p.badge))}</div>` : ""}
           </div>
         </div>
@@ -344,14 +350,16 @@
   const certMeta = c => [t(c.issuer), t(c.date)].filter(Boolean).map(x => mark(esc(x))).join(" · ");
   function renderCerts() {
     const list = D.certificates.filter(c => certFilter === "all" || c.group === certFilter);
-    bind("certs").innerHTML = list.map(c => {
+    const shown = expanded.certs ? list : list.slice(0, LIMIT.certs);
+    bind("certs-more").innerHTML = moreButton("certs", list.length, "cert-grid");
+    bind("certs").innerHTML = shown.map(c => {
       const docs = (c.docs || []).filter(d => safeUrl(d.image));
       const first = docs[0];
       const url = safeUrl((c.docs || []).find(d => safeUrl(d.url))?.url || c.url);
       const meta = certMeta(c);
       return `
       <article class="cert-card${first ? " has-doc" : ""}">
-        <div class="cert-top">${icon(c.icon || "award")}${first ? `<span class="cert-thumb" aria-hidden="true"><img src="${esc(first.image)}" alt="" loading="lazy"></span>` : ""}</div>
+        <div class="cert-top">${icon(c.icon || "award")}${first ? `<span class="cert-thumb"><img src="${esc(first.image)}" alt="${esc(`${t(c.title)} — ${t(first.label) || u("cert_alt")}`)}" loading="lazy"></span>` : ""}</div>
         <h3>${first ? `<button type="button" data-cert="${esc(c.id)}">${tx(c.title)}</button>` : tx(c.title)}</h3>
         ${meta ? `<p>${meta}</p>` : ""}
         <div class="cert-bottom"><span>${tx(c.topic)}</span><span class="cert-actions">
@@ -395,69 +403,18 @@
     if (certModal.hidden) return;
     certModal.hidden = true;
     openCert = null;
-    if (reader.hidden) document.body.style.overflow = "";
-    if (certReturn && certReturn.focus) certReturn.focus({ preventScroll: true });
-  }
-
-  /* ---------- Blog ---------- */
-  const sortedPosts = () => [...D.posts].sort((a, b) => String(b.date).localeCompare(String(a.date)));
-  function renderPosts() {
-    const posts = sortedPosts();
-    bind("posts").innerHTML = posts.length ? posts.map(p => `
-      <a class="post-card" href="#yazi-${esc(p.slug)}" data-slug="${esc(p.slug)}">
-        <div class="post-band"></div>
-        <div class="post-body">
-          <div class="post-meta">${fmtDate(p.date)} · ${readTime(t(p.body))} ${esc(u("min_read"))}</div>
-          <h3>${tx(p.title)}</h3>
-          <p>${tx(p.excerpt)}</p>
-          ${tags(p.tags)}
-          <span class="read-more">${esc(u("read_more"))} ${icon("arrow-right")}</span>
-        </div>
-      </a>`).join("") : `<div class="empty-card">${esc(u("no_posts"))}</div>`;
-  }
-
-  const reader = $("#reader");
-  let lastSlug = null;
-  function openPost(slug) {
-    const p = D.posts.find(x => x.slug === slug);
-    lastSlug = slug;
-    bind("reader").innerHTML = p ? `
-      <div class="post-meta">${fmtDate(p.date)} · ${readTime(t(p.body))} ${esc(u("min_read"))}</div>
-      <h1 id="reader-title">${tx(p.title)}</h1>
-      <p class="lede">${tx(p.excerpt)}</p>
-      <div class="prose">${t(p.body)}</div>
-      <div class="reader-foot">${tags(p.tags)}</div>` : `<h1 id="reader-title">${esc(u("not_found"))}</h1>`;
-    if (reader.hidden) {
-      reader.hidden = false;
-      document.body.style.overflow = "hidden";
-      $("[data-close-reader]").focus();
-    }
-    reader.scrollTop = 0;
-    if (p) setTitle(t(p.title));
-    icons();
-  }
-  function closePost() {
-    if (reader.hidden) return;
-    reader.hidden = true;
     document.body.style.overflow = "";
-    setTitle();
-    const card = $(`.post-card[data-slug="${CSS.escape(lastSlug || "")}"]`);
-    if (card) card.focus({ preventScroll: true });
+    if (certReturn && certReturn.focus) certReturn.focus({ preventScroll: true });
   }
 
   /* ---------- Yönlendirme ---------- */
   function route() {
     const h = decodeURIComponent(location.hash.slice(1));
-    if (h.startsWith("proje-")) { closePost(); showProject(h.slice(6)); return; }
-    if (h.startsWith("yazi-")) { if (currentProject) showHome(); openPost(h.slice(5)); return; }
-    closePost();
+    if (h.startsWith("proje-")) { showProject(h.slice(6)); return; }
     showHome(h);
   }
-  $("[data-close-reader]").addEventListener("click", () => { location.hash = "blog"; });
   document.addEventListener("keydown", e => {
-    if (e.key !== "Escape") return;
-    if (!certModal.hidden) { hideCert(); return; }
-    if (!reader.hidden) location.hash = "blog";
+    if (e.key === "Escape" && !certModal.hidden) hideCert();
   });
   window.addEventListener("hashchange", route);
 
@@ -500,26 +457,30 @@
     if (docTab) { openDoc = +docTab.dataset.doc; renderCertModal(); return; }
     const cchip = e.target.closest("[data-cert-filter]");
     if (cchip) { certFilter = cchip.dataset.certFilter; renderCertFilters(); renderCerts(); icons(); return; }
+    const more = e.target.closest("[data-more]");
+    if (more) { toggleMore(more.dataset.more); return; }
     const chip = e.target.closest("[data-filter]");
     if (chip) { filter = chip.dataset.filter; renderFilters(); renderProjects(); icons(); return; }
     const lb = e.target.closest(".lang-switch button");
     if (lb && lb.dataset.lang !== lang) { lang = lb.dataset.lang; store.set("lang", lang); renderAll(); }
   });
 
-  /* ---------- Başlat ---------- */
-  function applyBlogVisibility() {
-    const off = D.showBlog === false;
-    const sec = document.getElementById("blog");
-    if (sec) sec.hidden = off;
-    document.querySelectorAll('a[href="#blog"]').forEach(a => { a.hidden = off; });
+  function toggleMore(kind) {
+    expanded[kind] = !expanded[kind];
+    if (kind === "projects") renderProjects(); else renderCerts();
+    icons();
+    const btn = $(`[data-more="${kind}"]`);
+    // Açılınca odağı ilk yeni karta taşı; kapanınca düğmede kal.
+    const next = expanded[kind] && $(`#${kind === "projects" ? "projects-grid" : "cert-grid"} > :nth-child(${LIMIT[kind] + 1}) :is(h3 a, h3 button)`);
+    if (next) next.focus();
+    else if (btn) { btn.focus({ preventScroll: true }); btn.scrollIntoView({ block: "nearest" }); }
   }
 
+  /* ---------- Başlat ---------- */
   function renderAll() {
-    applyBlogVisibility();
     renderStatic(); renderHero(); renderAbout(); renderResume(); renderSkills();
-    renderFilters(); renderProjects(); renderAchievements(); renderCertFilters(); renderCerts(); renderPosts(); renderContact();
+    renderFilters(); renderProjects(); renderAchievements(); renderCertFilters(); renderCerts(); renderContact();
     if (currentProject) renderProjectPage(currentProject);
-    if (!reader.hidden && lastSlug) openPost(lastSlug);
     if (openCert) renderCertModal();
     icons();
   }
