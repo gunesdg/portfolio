@@ -177,7 +177,7 @@
 
   /* ---------- "Tümünü göster" ----------
      İlk bakışta projelerden ve sertifikalardan yalnızca ilk LIMIT kadarı görünür. */
-  const LIMIT = { projects: 6, certs: 6 };
+  const LIMIT = { projects: 4, certs: 6 };
   const expanded = { projects: false, certs: false };
   function moreButton(kind, total, controls) {
     if (total <= LIMIT[kind]) return "";

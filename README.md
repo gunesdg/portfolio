@@ -19,7 +19,7 @@ assets/cv/              → CV PDF dosyası (yolu content.js içindeki person.cv
 Hepsi `assets/js/content.js` içinde yapılır:
 
 - **Yeni proje:** `projects` listesindeki bir bloğu kopyala, virgülle altına yapıştır, düzenle. Ekran görüntüsünü `assets/img/` klasörüne koyup `image: "assets/img/dosya.png"` yaz; görseli kısaca anlatan `imageAlt: { tr: "...", en: "..." }` de ekle (ekran okuyucular ve arama motorları için).
-- **Gösterilen kart sayısı:** Projeler ve Sertifikalar ilk bakışta 6 kart gösterir, gerisi "Tümünü göster" ile açılır. Sayıyı `assets/js/app.js` içindeki `LIMIT` satırından değiştirebilirsin.
+- **Gösterilen kart sayısı:** İlk bakışta 4 proje ve 6 sertifika görünür, gerisi "Tümünü göster" ile açılır. Sayıyı `assets/js/app.js` içindeki `LIMIT` satırından değiştirebilirsin.
 - **Paylaşım görseli:** Bağlantı LinkedIn, WhatsApp gibi yerlerde paylaşılınca çıkan önizleme `assets/img/og-kapak.jpg` (1200×630). Adresini `index.html` içindeki `og:image` ve `twitter:image` satırları gösterir.
 - **Yeni sertifika / başarı:** `certificates` veya `achievements` listesine aynı şekilde ekle.
 - **Yeni proje kategorisi (filtre):** `categories` içine ekle, sonra projede `categories: ["anahtar"]` olarak kullan.
