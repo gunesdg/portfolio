@@ -419,7 +419,7 @@ window.PORTFOLIO = {
     {
       slug: "mevzuat-asistani",
       title: { tr: "Yapay Zekâ Destekli Mevzuat Asistanı", en: "AI Regulation Assistant" },
-      subtitle: { tr: "Belgeye dayalı soru-cevap asistanı", en: "Document-grounded Q&A assistant" },
+      subtitle: { tr: "Yalnızca mevzuattan yanıt veren soru-cevap asistanı", en: "A Q&A assistant that answers only from the regulations" },
       categories: ["ai"],
       year: "2025",
       featured: false,
@@ -427,18 +427,18 @@ window.PORTFOLIO = {
       visual: "chat",
       image: "assets/img/projects/mevzuat-asistani-kapak.jpg",
       imageAlt: { tr: "Mevzuat Asistanı için temsili kapak çizimi: mevzuat belgelerinden kaynak gösteren sohbet yanıtına ok (ekran görüntüsü değil)", en: "Illustrative cover for the Regulation Assistant: an arrow from regulation documents to a chat answer citing its source (not a screenshot)" },
-      summary: { tr: "İstanbul Gedik Üniversitesi'nin 96 yönetmelik ve yönergesi üzerinde çalışan, yanıtı ilgili maddeden verip döküman ve madde numarasını gösteren yerel RAG soru-cevap asistanı.", en: "A local RAG Q&A assistant over 96 Istanbul Gedik University regulations and directives that answers from the relevant article and shows the document and article number." },
+      summary: { tr: "Yanıtlarını yalnızca İstanbul Gedik Üniversitesi'nin 96 yönetmelik ve yönergesinden alan yerel RAG asistanı: her yanıtta döküman ve madde numarasını gösteriyor, mevzuatta karşılığı olmayan sorulara tahmin yürütmek yerine \"bulamadım\" diyor.", en: "A local RAG assistant that answers only from 96 Istanbul Gedik University regulations and directives: every answer cites the document and article number, and questions the regulations don't cover get \"not found\" instead of a guess." },
       role: null, team: null, context: null,
       contribution: { tr: "Mevzuat metinlerini MADDE başlıklarına göre parçalayan işleme hattını, çok dilli bir embedding modeli ve FAISS ile semantik aramayı, anahtar kelimeyle desteklenen hibrit sıralamayı ve kaynak kartları gösteren Streamlit arayüzünü geliştirdim. Yanıtlar varsayılan olarak doğrudan madde metninden alıntılanıyor; istenirse Ollama ile yerel bir dil modeli de kullanılabiliyor.", en: "I built the pipeline that splits regulation texts by their articles, semantic search with a multilingual embedding model and FAISS, keyword-assisted hybrid ranking, and a Streamlit interface with source cards. By default answers are quoted straight from the article text; a local language model can also be used through Ollama." },
       highlights: [
-        { tr: "96 yönetmelik ve yönergeden yaklaşık 2.000 madde parçası", en: "About 2,000 article chunks from 96 regulations and directives" },
+        { tr: "Yalnızca mevzuattan yanıt: karşılığı yoksa \"bulamadım\" der", en: "Answers only from the regulations: says \"not found\" otherwise" },
         { tr: "Her yanıtta döküman adı ve madde numarası", en: "Every answer cites the document and article number" },
         { tr: "Tamamen yerel ve ücretsiz: ücretli API yok", en: "Fully local and free: no paid API" }
       ],
       result: null,
       tech: ["Python", "sentence-transformers", "FAISS", "Streamlit", "RAG", "Ollama"],
       challenges: [
-        { problem: { tr: "Genel amaçlı bir dil modeli yönetmelikler hakkında kulağa doğru gelen ama belgede olmayan yanıtlar uydurabiliyordu.", en: "A general-purpose language model could make up answers about regulations that sounded right but weren't in the documents." }, solution: { tr: "Asistanı kapalı bir veri setiyle, RAG yaklaşımıyla kurdum: yanıtlar yalnızca üniversitenin mevzuat belgelerinden çıkarılan bağlama dayanarak üretiliyor.", en: "I built the assistant on a closed dataset with a RAG approach, so answers are generated only from context taken from the university's regulation documents." } },
+        { problem: { tr: "Genel amaçlı bir dil modeli yönetmelikler hakkında kulağa doğru gelen ama belgede olmayan yanıtlar uydurabiliyordu.", en: "A general-purpose language model could make up answers about regulations that sounded right but weren't in the documents." }, solution: { tr: "Asistanı kapalı bir veri setiyle, RAG yaklaşımıyla kurdum. Varsayılan modda yanıt, bulunan maddenin kendi cümlelerinden alıntılanıyor. Bulunan madde soruyu yeterince karşılamıyorsa en yakın madde yanıt diye gösterilmiyor, \"bulamadım\" deniyor. Yerel dil modeli modunda modele yalnızca bulunan maddeler veriliyor ve madde numarası göstermeyen yanıtlar reddediliyor.", en: "I built the assistant on a closed dataset with a RAG approach. By default the answer is quoted from the retrieved article's own sentences. If the best article doesn't really cover the question, it isn't presented as an answer; the assistant says \"not found\". In local language model mode the model only sees the retrieved articles, and answers that don't cite an article number are rejected." } },
         { problem: { tr: "Birçok birimin birbirine çok benzeyen staj ve uygulama yönergeleri var; yalnızca anlam benzerliğiyle arama, soruda adı geçen bölüm yerine başka bir bölümün yönergesini öne çıkarabiliyordu.", en: "Many units have near-identical internship and practice directives; ranking by meaning alone could surface another department's directive instead of the one named in the question." }, solution: { tr: "Sıralamayı hibrit yaptım: anlam benzerliği %70, sorudaki kelimelerin döküman ve madde başlığında geçmesi %30 ağırlık alıyor. Türkçe ekleri tolere etmek için basit bir kök bulma ve alan terimleri için eş anlamlı sözlüğü ekledim.", en: "I made ranking hybrid: semantic similarity weighs 70% and the question's words appearing in the document and article titles 30%. I added simple stemming to tolerate Turkish suffixes and a synonym list for domain terms." } }
       ],
       links: { demo: "", code: "https://github.com/gunesdg/mevzuat-asistani" }
