@@ -139,7 +139,8 @@ window.PORTFOLIO = {
   /* Her proje kendi sayfasına sahiptir: site.com/#proje-SLUG
      slug: yalnızca küçük harf, rakam ve tire
      visual: görsel yoksa çizim → web | mobile | terminal | data | graph | chat
-     image: ekran görüntüsü (örn. "assets/img/anatolia.png") — varsa çizimin yerine geçer */
+     image: ekran görüntüsü (örn. "assets/img/anatolia.png") — varsa çizimin yerine geçer
+     imageAlt: görseli kısaca anlatan metin (ekran okuyucular ve arama motorları için) */
   projects: [
     {
       slug: "kardiyo-mlp",
@@ -151,6 +152,7 @@ window.PORTFOLIO = {
       badge: { tr: "Kütüphanesiz MLP", en: "No-library MLP" },
       visual: "data",
       image: "assets/img/projects/kardiyo-kapak.jpg",
+      imageAlt: { tr: "Kardiyo MLP uygulamasının üç ekranı: teşhis formu, ana ekran ve sinir ağı görünümü", en: "Three screens of the Kardiyo MLP app: diagnosis form, home screen and neural network view" },
       summary: { tr: "Hazır derin öğrenme kütüphanesi kullanmadan, ileri ve geri yayılımı zincir kuralıyla türetip NumPy ile kodladığımız 13-8-1 yapılı çok katmanlı algılayıcı. Kişi 13 klinik bulgusunu girip kalp-damar hastalığı olasılığını görebiliyor; bu bir teşhis değil, bilgi amaçlı bir risk tahmini.", en: "A 13-8-1 multilayer perceptron whose forward and backward passes we derived with the chain rule and coded in NumPy, without any deep-learning library. A user enters 13 clinical findings and sees the probability of cardiovascular disease; it is an informational risk estimate, not a diagnosis." },
       role: { tr: "Mobil uygulama (v2.0) ve sunumda veri hazırlığı–model tasarımı", en: "Mobile app (v2.0); presented data preparation & model design" },
       team: { tr: "4 kişilik ekip", en: "Team of 4" },
@@ -191,6 +193,7 @@ window.PORTFOLIO = {
       badge: { tr: "Veritabanı · Bireysel proje", en: "Database · Solo project" },
       visual: "data",
       image: "assets/img/projects/solea-genel-bakis.jpg",
+      imageAlt: { tr: "Solea AI yönetim panelinin genel bakış ekranı: paket yörüngeleri, aktif abone ve gelir kartları", en: "Solea AI admin panel overview: plan orbits, active subscriber and revenue cards" },
       summary: { tr: "Kurgusal bir yapay zekâ uygulamasının kullanıcılarını, paketlerini, aboneliklerini, ödemelerini ve destek taleplerini yöneten veritabanı ve yönetim paneli. Veri SQL Server'da duruyor; panel gelir, iptal ve kullanım analizlerini doğrudan veritabanından hesaplıyor.", en: "A database and admin panel that manages the users, plans, subscriptions, payments and support tickets of a fictional AI app. The data lives in SQL Server, and the panel computes revenue, churn and usage analytics straight from the database." },
       role: { tr: "Veritabanı tasarımı, backend ve arayüz", en: "Database design, backend & frontend" },
       team: { tr: "Bireysel", en: "Solo" },
@@ -228,6 +231,7 @@ window.PORTFOLIO = {
       badge: { tr: "TÜBİTAK 2209-A · Final projesi", en: "TÜBİTAK 2209-A · Final project" },
       visual: "mobile",
       image: "assets/img/projects/unipath-kapak.jpg",
+      imageAlt: { tr: "UNIPATH uygulamasının üç ekranı: binalar listesi, ana sayfa ve kampüs haritası", en: "Three screens of the UNIPATH app: building list, home screen and campus map" },
       summary: { tr: "İstanbul Gedik Üniversitesi kampüsünde bina dışı ve bina içi sesli yol tarifi veren; dersliğin dolu olup olmadığını, hocanın ofiste mi derste mi olduğunu ve birimlerin açık olup olmadığını ders programına göre gösteren mobil navigasyon uygulaması.", en: "A mobile navigation app for the Istanbul Gedik University campus that gives spoken directions outdoors and inside buildings, and uses the timetable to show whether a classroom is in use, whether a lecturer is in their office or teaching, and whether offices are open." },
       role: { tr: "Tasarım ve geliştirme", en: "Design & development" },
       team: { tr: "3 kişilik ekip", en: "Team of 3" },
@@ -271,6 +275,7 @@ window.PORTFOLIO = {
       badge: { tr: "TEKNOFEST 5. ✦", en: "TEKNOFEST 5th ✦" },
       visual: "data",
       image: "assets/img/projects/anatolia-karsilastirma.jpg",
+      imageAlt: { tr: "Anatolia AI karşılaştırma paneli: katılım bankalarının kâr payı oranları, güven puanı ve kaynak bağlantılarıyla", en: "Anatolia AI comparison panel: participation banks' profit-share rates with confidence scores and source links" },
       summary: { tr: "Katılım bankalarının kampanya ve ürün metinlerinden finansal bilgileri çıkaran, bankaları karşılaştıran ve sonuçları dashboard ile chatbot üzerinden sunan yapay zekâ platformu.", en: "An AI platform that extracts financial details from participation banks' campaign and product texts, compares banks and presents results via a dashboard and chatbot." },
       role: { tr: "Geliştirici", en: "Developer" },
       team: { tr: "4 kişilik ekip", en: "Team of 4" },
@@ -303,7 +308,8 @@ window.PORTFOLIO = {
       featured: false,
       badge: { tr: "Laravel öğrenme projesi", en: "Laravel learning project" },
       visual: "web",
-      image: "",
+      image: "assets/img/projects/my-admin-kapak.jpg",
+      imageAlt: { tr: "my-admin için temsili kapak çizimi: görev listesi ve mesaj kutusu olan yönetim paneli (ekran görüntüsü değil)", en: "Illustrative cover for my-admin: an admin panel with a task list and a message box (not a screenshot)" },
       summary: { tr: "Laravel'i öğrenmek için geliştirdiğim; kullanıcı ve yönetici rollerine göre farklı arayüzler sunan, görev yönetimi ve mesajlaşma özelliklerine sahip web tabanlı panel.", en: "A web-based panel I built to learn Laravel, with role-specific interfaces for users and admins, task management and messaging." },
       role: { tr: "Yarı zamanlı öğrenci geliştirici", en: "Part-time student developer" },
       team: null,
@@ -335,6 +341,7 @@ window.PORTFOLIO = {
       badge: null,
       visual: "graph",
       image: "assets/img/projects/sinav-cakisma-grafi.jpg",
+      imageAlt: { tr: "Sınav çizelgeleyicinin çakışma grafı: dersler düğüm, çakışmalar kenar olarak renklendirilmiş", en: "Exam scheduler conflict graph: courses as coloured vertices, conflicts as edges" },
       summary: { tr: "Ayrık matematik kısıtlarına uygun, DSATUR ve Bipartite Matching algoritmalarıyla çalışan sıfır çakışmalı ders ve sınav takvimi otomasyonu.", en: "A zero-conflict course and exam timetable generator built on discrete-math constraints using DSATUR and bipartite matching." },
       role: null, team: null,
       context: { tr: "Ayrık Matematik", en: "Discrete Mathematics" },
@@ -364,7 +371,8 @@ window.PORTFOLIO = {
       featured: false,
       badge: null,
       visual: "web",
-      image: "",
+      image: "assets/img/projects/ogrenci-yonetim-kapak.jpg",
+      imageAlt: { tr: "Öğrenci Kayıt ve Yönetim Sistemi için temsili kapak çizimi: düzenle ve sil düğmeli öğrenci tablosu ile kayıt formu (ekran görüntüsü değil)", en: "Illustrative cover for the Student Registration System: a student table with edit and delete buttons and a form (not a screenshot)" },
       summary: { tr: "Nesne yönelimli programlama prensipleriyle tasarlanmış, listeyi anlık yenileyen (DataGrid Refresh) masaüstü yönetim paneli.", en: "A desktop management panel designed with OOP principles, featuring live list refresh (DataGrid Refresh)." },
       role: null, team: null, context: null,
       contribution: { tr: "Veritabanı şemasını tasarladım; ekleme, silme, güncelleme ve listeleme (CRUD) süreçlerini ve SQL bağlantı mimarisini uçtan uca kodladım.", en: "I designed the database schema and coded the CRUD flows and SQL connection architecture end-to-end." },
@@ -391,7 +399,8 @@ window.PORTFOLIO = {
       featured: false,
       badge: null,
       visual: "terminal",
-      image: "",
+      image: "assets/img/projects/ai-platform-kapak.jpg",
+      imageAlt: { tr: "Web platformu dağıtımı için temsili kapak çizimi: git push ve vercel komutlarından yayındaki sohbet arayüzüne ok (ekran görüntüsü değil)", en: "Illustrative cover for the platform deployment: an arrow from git push and vercel commands to the live chat interface (not a screenshot)" },
       summary: { tr: "Açık kaynaklı bir yapay zekâ backend altyapısının incelenip yerel ortama entegre edilmesi ve bulutta yayına alınması projesi.", en: "Analysing an open-source AI backend, integrating it locally and deploying it to the cloud." },
       role: null, team: null, context: null,
       contribution: { tr: "GitHub'daki kaynak kodu analiz ederek backend yapılandırmasını ve arayüz kişiselleştirmelerini yaptım; Git ile sürüm kontrolünü yöneterek uygulamayı Vercel'de uçtan uca yayına aldım.", en: "I analysed the source on GitHub, configured the backend and customised the UI, then managed versioning with Git and deployed the app end-to-end on Vercel." },
@@ -416,7 +425,8 @@ window.PORTFOLIO = {
       featured: false,
       badge: null,
       visual: "chat",
-      image: "",
+      image: "assets/img/projects/mevzuat-asistani-kapak.jpg",
+      imageAlt: { tr: "Mevzuat Asistanı için temsili kapak çizimi: mevzuat belgelerinden kaynak gösteren sohbet yanıtına ok (ekran görüntüsü değil)", en: "Illustrative cover for the Regulation Assistant: an arrow from regulation documents to a chat answer citing its source (not a screenshot)" },
       summary: { tr: "Üniversite mevzuat belgelerini kaynak alan, uydurma yanıtları önlemek için kapalı bir veri setiyle (RAG yaklaşımı) çalışan soru-cevap asistanı.", en: "A Q&A assistant grounded in university regulation documents, working on a closed dataset (RAG approach) to prevent hallucinated answers." },
       role: null, team: null, context: null,
       contribution: { tr: "Yapılandırılmış belgelerden bilgi çıkarımı, bağlama dayalı yanıt üretimi ve uygulamanın Vercel üzerinde yayına alınması süreçlerini yürüttüm.", en: "I handled information extraction from structured documents, context-based answer generation and deploying the app on Vercel." },
@@ -441,7 +451,8 @@ window.PORTFOLIO = {
       featured: false,
       badge: null,
       visual: "web",
-      image: "",
+      image: "assets/img/projects/masaustu-prototipleri-kapak.jpg",
+      imageAlt: { tr: "Masaüstü Uygulama Prototipleri için temsili kapak çizimi: üst üste pencereler ve kalıtım gösteren sınıf diyagramı (ekran görüntüsü değil)", en: "Illustrative cover for the Desktop Prototypes: overlapping windows and a class diagram showing inheritance (not a screenshot)" },
       summary: { tr: "Nesne Yönelimli Programlama dersi kapsamında geliştirilen çeşitli masaüstü yazılım mimarisi ve veritabanı entegrasyonu örnekleri.", en: "A set of desktop software architecture and database integration examples built for the Object-Oriented Programming course." },
       role: null, team: null,
       context: { tr: "Nesne Yönelimli Programlama dersi", en: "Object-Oriented Programming course" },
@@ -605,26 +616,5 @@ window.PORTFOLIO = {
       topic: { tr: "Kariyer", en: "Career" },
       docs: []
     }
-  ],
-
-  /* ---------------- BLOG YAZILARI ---------------- */
-  // İlk yazını eklemek için aşağıdaki şablonu kopyalayıp [ ] arasına yapıştır:
-  /*
-    {
-      slug: "ilk-yazim",                 // adres: site.com/#yazi-ilk-yazim
-      date: "2026-12-10",                // YYYY-AA-GG
-      tags: ["Laravel"],
-      title: { tr: "Başlık", en: "Title" },
-      excerpt: { tr: "Kısa özet", en: "Short summary" },
-      body: {
-        tr: `<p>Paragraf...</p><h2>Ara başlık</h2><pre><code>kod</code></pre>`,
-        en: `<p>Paragraph...</p>`
-      }
-    }
-  */
-  posts: [],
-
-  // Yazılar bölümü: true yapınca bölüm ve menü bağlantısı yeniden görünür.
-  // (Açarsan i18n.js'te iletişim başlığını "08 /" olarak geri al.)
-  showBlog: false
+  ]
 };

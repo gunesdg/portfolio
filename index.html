@@ -5,10 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#078ed4">
   <title>Ecegüneş Dağ (EGD) — Yazılım Mühendisliği Portfolyosu</title>
-  <meta name="description" content="Ecegüneş Dağ — yazılım mühendisliği öğrencisi. Projeler, deneyim, TEKNOFEST 2026 derecesi, sertifikalar ve yazılar.">
+  <meta name="description" content="Ecegüneş Dağ — yazılım mühendisliği öğrencisi. Projeler, deneyim, TEKNOFEST 2026 derecesi ve sertifikalar.">
+  <link rel="canonical" href="https://ecegunesdag.vercel.app/">
+  <!-- Bağlantı önizlemesi (LinkedIn, WhatsApp, X vb.). Görsel: assets/img/og-kapak.jpg, 1200×630 -->
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ecegüneş Dağ">
+  <meta property="og:url" content="https://ecegunesdag.vercel.app/">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:title" content="Ecegüneş Dağ (EGD) — Yazılım Mühendisliği Portfolyosu">
-  <meta property="og:description" content="Projeler, deneyim, sertifikalar, başarılar ve yazılar.">
+  <meta property="og:description" content="Projeler, deneyim, TEKNOFEST 2026 derecesi, sertifikalar ve başarılar.">
+  <meta property="og:image" content="https://ecegunesdag.vercel.app/assets/img/og-kapak.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ecegüneş Dağ portfolyosu: mavi zemin üzerinde KODLA ÜRET. başlığı, isim ve kod penceresi çizimi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ecegüneş Dağ (EGD) — Yazılım Mühendisliği Portfolyosu">
+  <meta name="twitter:description" content="Projeler, deneyim, TEKNOFEST 2026 derecesi, sertifikalar ve başarılar.">
+  <meta name="twitter:image" content="https://ecegunesdag.vercel.app/assets/img/og-kapak.jpg">
+  <meta name="twitter:image:alt" content="Ecegüneş Dağ portfolyosu: mavi zemin üzerinde KODLA ÜRET. başlığı, isim ve kod penceresi çizimi">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='8' width='56' height='48' rx='10' fill='%23f78ae9' stroke='%23101128' stroke-width='4' transform='rotate(-6 32 32)'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='22' fill='%23101128' letter-spacing='-1'%3EEGD%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +62,6 @@
           <a href="#projeler" data-i18n="nav_projects">Projeler</a>
           <a href="#basarilar" data-i18n="nav_achievements">Başarılar</a>
           <a href="#sertifikalar" data-i18n="nav_certs">Sertifikalar</a>
-          <a href="#blog" data-i18n="nav_blog">Blog</a>
           <a class="nav-cta" href="#iletisim"><span data-i18n="nav_cta">İletişime geç</span> <i data-lucide="arrow-up-right"></i></a>
         </div>
       </div>
@@ -146,7 +161,8 @@
           <p class="section-note" data-i18n="projects_note"></p>
         </div>
         <div class="filter-row" role="group" data-i18n-aria="filter_label" data-bind="filters"></div>
-        <div class="projects-grid" data-bind="projects" aria-live="polite"></div>
+        <div class="projects-grid" id="projects-grid" data-bind="projects" aria-live="polite"></div>
+        <div class="more-row" data-bind="projects-more"></div>
       </div>
     </section>
 
@@ -169,26 +185,17 @@
           <p class="section-note" data-i18n="certs_note"></p>
         </div>
         <div class="filter-row" role="group" data-i18n-aria="filter_label" data-bind="cert-filters"></div>
-        <div class="cert-grid" data-bind="certs"></div>
+        <div class="cert-grid" id="cert-grid" data-bind="certs"></div>
+        <div class="more-row" data-bind="certs-more"></div>
       </div>
     </section>
 
-    <!-- BLOG -->
-    <section id="blog" class="section white-section" aria-labelledby="blog-title">
-      <div class="shell">
-        <div class="section-head">
-          <div><div class="section-kicker" data-i18n="blog_kicker">07 / NOT DEFTERİ</div><h2 id="blog-title" data-i18n="blog_title">Yazılar.</h2></div>
-          <p class="section-note" data-i18n="blog_note"></p>
-        </div>
-        <div class="blog-grid" data-bind="posts"></div>
-      </div>
-    </section>
 
     <!-- İLETİŞİM -->
     <section id="iletisim" class="section contact-section" aria-labelledby="contact-title">
       <div class="shell">
         <div class="contact-box">
-          <div class="section-kicker" data-i18n="contact_kicker">08 / BAĞLANTI KURALIM</div>
+          <div class="section-kicker" data-i18n="contact_kicker">07 / BAĞLANTI KURALIM</div>
           <h2 id="contact-title" data-i18n="contact_title">Birlikte ne inşa edebiliriz?</h2>
           <p data-i18n="contact_text"></p>
           <div class="contact-list" data-bind="contact"></div>
@@ -209,14 +216,6 @@
     </div>
   </footer>
 
-  <!-- Blog yazısı okuyucu -->
-  <div id="reader" class="reader" hidden role="dialog" aria-modal="true" aria-labelledby="reader-title">
-    <div class="reader-bar"><div class="shell">
-      <span class="brand"><span class="logo" data-bind="mark3">EGD</span></span>
-      <button type="button" class="reader-close" data-close-reader><i data-lucide="arrow-left"></i> <span data-i18n="back">Yazılara dön</span></button>
-    </div></div>
-    <article data-bind="reader"></article>
-  </div>
 
   <!-- Sertifika görüntüleyici -->
   <div id="cert-modal" class="cert-modal" hidden>
